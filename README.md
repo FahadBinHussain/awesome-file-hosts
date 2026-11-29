@@ -19,7 +19,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 255 verified hosts checked against current public sources as of 2026-09-03.
+- 256 verified hosts checked against current public sources as of 2026-11-29.
 - 1 main-host leads still in review and 207 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
@@ -108,6 +108,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [FEX.NET](https://new.fex.net/en/) - Modern cloud storage and file-sharing service with online viewing, link sharing, Android app support, and encrypted-in-transit data handling. _(Free: Free forever | Max: Conditional | Retention: No automatic expiry | Account: Yes)_
 - [File-Upload.net](https://www.file-upload.net/en/) - Guest-friendly German file host with 1 GB uploads, up to one year of storage, optional registration for management features, and desktop/mobile upload tools. _(Free: Free forever | Max: 1 GB | Retention: 365 days | Account: No)_
 - [File.AL](https://file.al/) - Account-based file host with browser and remote URL uploads, a free registered tier, and structured premium comparison published on the site. _(Free: Free forever | Max: 20 GB | Retention: 30 days | Account: Yes)_
+- [file.cafe](https://file.cafe/) - File-sharing service with guest browser uploads, 20 GB per-file limit, short share links, password protection, multi-file collections, and an open-source CLI for terminals, CI, and AI coding agents. _(Free: Free forever | Max: 20 GB | Retention: 7 days | Account: No | CLI)_
 - [file.io](https://www.file.io/) - Temporary file sharing service with a public REST API and auto-delete behavior. _(Free: Free forever | Max: 4 GB | Retention: 1 download | Account: No | API | CLI)_
 - [file.kiwi](https://file.kiwi/) - End-to-end encrypted no-account file-sharing service with unlimited file size, 90-hour free retention, public API, Node.js CLI, resumable uploads, and WebFolder sharing. _(Free: Free forever | Max: Unlimited | Retention: 90 hours | Account: No | API | CLI | E2EE)_
 - [file2.me](https://file2.me/) - Korean temporary file sharing service with guest uploads, a free account tier, CLI examples, 500 MB guest files, 1 GB free-account files, and 5 GB free storage. _(Free: Free forever | Max: 1 GB | Retention: 3 days | Account: No | API | CLI)_
