@@ -9557,6 +9557,171 @@
     }
   },
   {
+    "name": "file.cafe",
+    "url": "https://file.cafe/",
+    "summary": "File-sharing service with guest browser uploads, 20 GB per-file limit, short share links, password protection, multi-file collections, and an open-source CLI for terminals, CI, and AI coding agents.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "Guest uploads and free accounts are available without payment; paid plans add more storage and stop account files from expiring.",
+      "source_refs": [
+        0,
+        2
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 20,
+        "unit": "GB",
+        "notes": "The homepage upload box allows files up to 20 GB on the free and guest flow.",
+        "source_refs": [
+          0
+        ]
+      },
+      "max_file_size_guest": {
+        "value": 20,
+        "unit": "GB",
+        "notes": "Guest uploads from the homepage are limited to 20 GB per file.",
+        "source_refs": [
+          0
+        ]
+      },
+      "max_file_size_account": {
+        "value": 20,
+        "unit": "GB",
+        "notes": "Free accounts without a plan have the same 20 GB per-file limit; paid plans set their own per-file limits.",
+        "source_refs": [
+          0,
+          2
+        ]
+      },
+      "retention": {
+        "value": 7,
+        "unit": "days",
+        "notes": "The terms say guest uploads are deleted 7 days after upload and free-account uploads default to 30 days, measured from the upload date. Paid plans keep account files without an expiration date.",
+        "source_refs": [
+          1,
+          2
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "not-applicable",
+        "notes": "The terms describe file.cafe as temporary file sharing; free uploads expire, and the public pages do not publish a free storage quota. Paid plans list storage allowances.",
+        "source_refs": [
+          1,
+          2
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "The public pages do not publish a download or transfer cap.",
+        "source_refs": [
+          1
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "Guests can upload from the browser; a free account keeps uploads in a dashboard for 30 days and is required for the CLI. Paid plans stop account files from expiring.",
+      "source_refs": [
+        0,
+        2,
+        3
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": true,
+      "cli_example": "npx filecafe upload report.pdf",
+      "notes": "The open-source filecafe CLI (npm) uploads files, prints share links or JSON, creates collections, and logs in through the browser or an API token for CI. No standalone public API reference is published.",
+      "source_refs": [
+        3,
+        4
+      ]
+    },
+    "content": {
+      "allowed_file_types": {
+        "mode": "all_except_prohibited",
+        "notes": "The terms allow most file types but forbid .exe, .scr, .com, .pif, .apk, .ipa, .docm, .xlsm, and .pptm files, plus malware and illegal content.",
+        "source_refs": [
+          1
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": [
+          ".exe",
+          ".scr",
+          ".com",
+          ".pif",
+          ".apk",
+          ".ipa",
+          ".docm",
+          ".xlsm",
+          ".pptm"
+        ]
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Every file gets a share page with a preview and download button; files and collections can be password protected.",
+        "source_refs": [
+          3
+        ]
+      }
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The terms say password protection restricts access through the service but is not end-to-end encryption. Uploads are checked for malware and known illegal content.",
+      "source_refs": [
+        1
+      ]
+    },
+    "tags": [
+      "file-sharing",
+      "guest-upload",
+      "free-account",
+      "cli",
+      "password-protection",
+      "temporary",
+      "premium-upgrade"
+    ],
+    "sources": [
+      {
+        "label": "file.cafe homepage",
+        "url": "https://file.cafe/",
+        "retrieved_at": "2026-11-29",
+        "notes": "Guest upload box, 20 GB per-file limit, and guest and account retention."
+      },
+      {
+        "label": "file.cafe terms",
+        "url": "https://file.cafe/terms-and-conditions",
+        "retrieved_at": "2026-11-29",
+        "notes": "Retention rules, restricted file extensions, prohibited content, and the statement that password protection is not end-to-end encryption."
+      },
+      {
+        "label": "file.cafe pricing",
+        "url": "https://file.cafe/pricing",
+        "retrieved_at": "2026-11-29",
+        "notes": "Free guest and account retention, and paid plans that stop account files from expiring."
+      },
+      {
+        "label": "file.cafe docs",
+        "url": "https://file.cafe/docs/introduction",
+        "retrieved_at": "2026-11-29",
+        "notes": "Share pages, password protection, collections, and browser, CLI, and coding-agent upload paths."
+      },
+      {
+        "label": "file.cafe CLI docs",
+        "url": "https://file.cafe/docs/cli",
+        "retrieved_at": "2026-11-29",
+        "notes": "Open-source filecafe CLI install, login, upload commands, and JSON output."
+      }
+    ]
+  },
+  {
     "name": "file.io",
     "url": "https://www.file.io/",
     "summary": "Temporary file sharing service with a public REST API and auto-delete behavior.",
