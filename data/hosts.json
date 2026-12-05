@@ -9173,7 +9173,7 @@
   },
   {
     "name": "FEX.NET",
-    "url": "https://new.fex.net/en/",
+    "url": "https://fex.net/",
     "summary": "Modern cloud storage and file-sharing service with online viewing, link sharing, Android app support, and encrypted-in-transit data handling.",
     "free_model": {
       "value": "free-forever",
@@ -9193,13 +9193,11 @@
         ]
       },
       "retention": {
-        "value": null,
-        "unit": null,
-        "status": "no-automatic-expiry",
-        "notes": "FEX.NET is presented as account-based cloud storage where files remain safely accessible in the cloud from any device. The cited first-party pages do not describe automatic deletion of normal stored files, so this is treated as remaining until the user deletes them.",
+        "value": 7,
+        "unit": "days",
+        "notes": "The official terms say free files are stored within 7 days from the date of creation of the key, and the administration reserves the right to delete or block files. Paid accounts remain valid until the subscription is terminated.",
         "source_refs": [
-          0,
-          1
+          3
         ]
       },
       "storage": {
@@ -9225,11 +9223,10 @@
       }
     },
     "account": {
-      "required": true,
-      "benefits": "The current product pages and app positioning revolve around account-based cloud storage, online viewing, and shared links.",
+      "required": false,
+      "benefits": "The official terms say users are entitled to create an account, so an account is optional; free files are stored for 7 days from key creation, while paid accounts add validity and functionality.",
       "source_refs": [
-        0,
-        1
+        3
       ]
     },
     "developer": {
@@ -9276,6 +9273,12 @@
         "url": "https://new.fex.net/pricing",
         "retrieved_at": "2026-04-27",
         "notes": "Current official pricing entry point, though the accessible public text is limited by JavaScript rendering."
+      },
+      {
+        "label": "Terms of Service recheck",
+        "url": "https://fex.net/terms-1",
+        "retrieved_at": "2026-12-05",
+        "notes": "Rechecked live terms: free files stored within 7 days from the date of creation of the key; users are entitled to create an account, so an account is optional; the administration reserves the right to delete or block files. The recorded new.fex.net entry point no longer resolves (DNS failure, Dec 5), so the entry URL now points at fex.net."
       }
     ],
     "content": {
@@ -10548,14 +10551,14 @@
     },
     "limits": {
       "max_file_size": {
-        "value": 6,
+        "value": 5,
         "unit": "GB",
-        "notes": "The visible web uploader and homepage currently advertise a 6 GB maximum upload size. The FAQ still says up to 5 GB per transfer, while the API docs cap authenticated large uploads at 5 GB, so the larger 6 GB figure is treated as the current browser-based guest/web flow rather than a universal API ceiling.",
+        "notes": "The FAQ states 5 GB per transfer on a free account, and the homepage no longer shows the old 6 GB figure. The API docs cap authenticated large uploads at 5 GB, so 5 GB is now the free ceiling across flows.",
         "source_refs": [
           0,
           1,
           3,
-          4
+          5
         ]
       },
       "retention": {
@@ -10587,12 +10590,13 @@
         ]
       },
       "max_file_size_guest": {
-        "value": 6,
+        "value": 5,
         "unit": "GB",
-        "notes": "The visible guest/web upload flow currently shows a 6 GB maximum upload file size and expiry choices including keeping files until 7 days of inactivity.",
+        "notes": "The free web flow now caps transfers at 5 GB per transfer, with expiry choices including keeping files until 7 days of inactivity.",
         "source_refs": [
           0,
-          4
+          1,
+          5
         ]
       },
       "max_file_size_account": {
@@ -10681,6 +10685,12 @@
         "url": "https://file.fast/",
         "retrieved_at": "2026-04-28",
         "notes": "User-provided screenshot of the live uploader showing 'Maximum upload file size: 6GB' and retention options including 'Keep Until Inactive (7 days)'."
+      },
+      {
+        "label": "FAQ recheck",
+        "url": "https://file.fast/faq",
+        "retrieved_at": "2026-12-05",
+        "notes": "Rechecked live FAQ: 5 GB per transfer on a free account, seven days on Free, recipients need no account."
       }
     ],
     "content": {
@@ -29237,12 +29247,13 @@
     },
     "limits": {
       "max_file_size": {
-        "value": 200,
+        "value": 100,
         "unit": "MB",
-        "notes": "The current upload page states a 200 MB maximum file size.",
+        "notes": "The current upload page states a 100 MB maximum file size per file.",
         "source_refs": [
           0,
-          1
+          1,
+          2
         ]
       },
       "retention": {
@@ -29339,6 +29350,12 @@
         "url": "https://uafile.com/?setlang=ru",
         "retrieved_at": "2026-04-27",
         "notes": "Current rules page with the same 200 MB max size, 30-day inactivity deletion, and per-IP rate limits."
+      },
+      {
+        "label": "UAFile homepage rules recheck",
+        "url": "https://www.uafile.com/",
+        "retrieved_at": "2026-12-05",
+        "notes": "Rechecked live rules: maximum 100 MB per file, files deleted after 30 days without downloads, files under 500 KB can remain longer."
       }
     ]
   },
