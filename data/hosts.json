@@ -6232,6 +6232,155 @@
     }
   },
   {
+    "name": "DROP",
+    "url": "https://drop.space/",
+    "summary": "Browser-based temporary file delivery and upload-only file requests. Senders sign in to share a download link. Recipients and invited uploaders can use their links without an account.",
+    "free_model": {
+      "value": "unknown",
+      "notes": "The reviewed public guides document access and transfer limits but do not state a permanent free-tier commitment or a trial duration. Optional paid Wallet credit can extend a link to 12 calendar months.",
+      "source_refs": [
+        0,
+        3
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 10,
+        "unit": "GB",
+        "notes": "10,000,000,000 bytes for the entire transfer. One file may use the full allowance. Multiple files share it.",
+        "source_refs": [
+          0,
+          1
+        ]
+      },
+      "retention": {
+        "value": 72,
+        "unit": "hours",
+        "notes": "For a signed-in or claimed transfer, measured from transfer creation. An unclaimed direct upload expires after 24 hours. Each request delivery has its own expiry.",
+        "source_refs": [
+          3,
+          6
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "notes": "Time-limited deliveries. No persistent account storage allowance is listed.",
+        "source_refs": [
+          0,
+          6
+        ],
+        "status": "not-applicable"
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "The cited documentation lists a transfer size limit; no numerical monthly or daily bandwidth allowance is specified.",
+        "source_refs": [
+          0,
+          1
+        ]
+      }
+    },
+    "account": {
+      "required": true,
+      "benefits": "The sender signs in to turn a direct upload into a shareable download link. Creating a file request also requires sign-in. The download recipient and a guest submitting to an existing request do not need accounts.",
+      "source_refs": [
+        0,
+        2,
+        3
+      ]
+    },
+    "developer": {
+      "api_available": true,
+      "api_docs_url": "https://drop.space/en/agent-file-transfer/",
+      "cli_friendly": true,
+      "cli_example": null,
+      "notes": "A compatible command-line MCP client can connect using a personal credential. The authenticated agent sends selected files and can receive enabled request deliveries.",
+      "source_refs": [
+        4
+      ]
+    },
+    "content": {
+      "allowed_file_types": {
+        "mode": "see-notes",
+        "notes": "The terms require rights to share the files and prohibit unlawful, infringing or malicious content. The terms do not provide an extension allowlist.",
+        "allowed_extensions": [],
+        "blocked_extensions": [],
+        "source_refs": [
+          5
+        ]
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Sharing links are the core flow; recipients download individual files or one ZIP.",
+        "source_refs": [
+          0,
+          5
+        ]
+      }
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The service documents HTTPS in transit and access to originals to deliver or preview them. The cited evidence does not specify a storage encryption algorithm.",
+      "source_refs": [
+        2
+      ]
+    },
+    "tags": [
+      "file-transfer",
+      "temporary-transfer",
+      "file-request",
+      "mcp"
+    ],
+    "sources": [
+      {
+        "label": "Transfer limits and accounts",
+        "url": "https://drop.space/en/about/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Product identity, total size and lifetime of a transfer."
+      },
+      {
+        "label": "Current configuration",
+        "url": "https://drop.space/api/config",
+        "retrieved_at": "2026-12-07",
+        "notes": "Public configuration exposes the total size limit in bytes."
+      },
+      {
+        "label": "Browser permission tests",
+        "url": "https://drop.space/en/evidence/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Who can download a shared file, what guests can see on a request, and how HTTPS differs from end-to-end encryption."
+      },
+      {
+        "label": "Account-free client submissions",
+        "url": "https://drop.space/en/request-files/",
+        "retrieved_at": "2026-12-07",
+        "notes": "The request owner signs in. Each client can upload without registering."
+      },
+      {
+        "label": "Agent integration",
+        "url": "https://drop.space/en/agent-file-transfer/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Authenticated MCP connection and file processing permissions."
+      },
+      {
+        "label": "Terms of service",
+        "url": "https://drop.space/terms",
+        "retrieved_at": "2026-12-07",
+        "notes": "Upload rights and prohibited content."
+      },
+      {
+        "label": "Transfer lifetime",
+        "url": "https://drop.space/en/blog/expired-transfer/",
+        "retrieved_at": "2026-12-07",
+        "notes": "24-hour unclaimed window and 72-hour total lifetime after claiming; expiry is measured from creation."
+      }
+    ]
+  },
+  {
     "name": "Drop.download",
     "url": "https://drop.download/",
     "summary": "Free account file host with 5 GB uploads, unlimited-storage marketing, FTP/API navigation, and premium download upgrades.",
@@ -12309,6 +12458,133 @@
         "notes": "Seed table listed Filestore as 2 GB / 15 days; current official upload page confirms 2 GB but the accessible terms do not publish a simple 15-day rule."
       }
     ]
+  },
+  {
+    "name": "filez.stream",
+    "url": "https://filez.stream/",
+    "summary": "Account-free file sharing with browser-side encryption, unlimited uploads, files up to 500 GB, and a daily full-speed download allowance followed by slower downloads.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "Uploads are free and unlimited without an account. The first 200 GB downloaded each day go at full speed, then 5.0 MB/s; donating $10 or more in total removes the limit for good.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 500,
+        "unit": "GB",
+        "notes": "The homepage advertises files up to 500 GB.",
+        "source_refs": [
+          0
+        ]
+      },
+      "retention": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "Expiry is chosen by the uploader at upload time ('keep for'); no fixed published retention period.",
+        "source_refs": [
+          2
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "A total storage allowance was not found on the homepage reviewed."
+      },
+      "bandwidth": {
+        "value": 200,
+        "unit": "GB/day",
+        "notes": "The first 200 GB downloaded each day go at full speed, then downloads continue at 5.0 MB/s until the day rolls over; donating $10 or more in total removes the limit for good.",
+        "source_refs": [
+          0,
+          1
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "The homepage says no account is needed; it describes a browser key for managing uploaded files.",
+      "source_refs": [
+        0
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "No public API or CLI documentation was found on the homepage reviewed."
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": true,
+      "server_side_encryption": null,
+      "notes": "Files are encrypted in the browser before upload; the key is the part of the link after #, which browsers never send to any server.",
+      "source_refs": [
+        0,
+        2
+      ]
+    },
+    "tags": [
+      "file-host",
+      "guest-upload",
+      "large-file",
+      "client-side-encryption"
+    ],
+    "sources": [
+      {
+        "label": "filez.stream homepage",
+        "url": "https://filez.stream/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Homepage advertises no account, browser-side encryption, unlimited uploads, files up to 500 GB, and a daily per-downloader full-speed allowance followed by a slower speed."
+      },
+      {
+        "label": "Pricing and donations",
+        "url": "https://filez.stream/money",
+        "retrieved_at": "2026-12-07",
+        "notes": "No ads right now; uploads free and unlimited; 200 GB/day full speed then 5.0 MB/s; $10+ total donation removes the limit for good."
+      },
+      {
+        "label": "Rules",
+        "url": "https://filez.stream/rules",
+        "retrieved_at": "2026-12-07",
+        "notes": "Browser-side encryption with key in link fragment; files stay as long as chosen at upload; 500 GB max; blocked file types; 18+ for adult content; CSAM zero tolerance."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "see-notes",
+        "notes": "The rules page blocks executables, scripts, installers, shortcuts, disk images, active web files (HTML/SVG), and macro-enabled documents. The rules page permits adult uploads (18+ only) and bans CSAM, heavy gore, non-consensual content, and malware.",
+        "allowed_extensions": [],
+        "blocked_extensions": [
+          ".exe",
+          ".dll",
+          ".msi",
+          ".bat",
+          ".cmd",
+          ".ps1",
+          ".js",
+          ".sh",
+          ".py",
+          ".jar",
+          ".apk"
+        ],
+        "source_refs": [
+          2
+        ]
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "The service provides shareable file links.",
+        "source_refs": [
+          0
+        ]
+      }
+    }
   },
   {
     "name": "Fireload",
@@ -28900,6 +29176,129 @@
       "public_sharing": {
         "value": true,
         "notes": "Public link or share-page support is part of this verified file-sharing record; see the cited source notes for the current sharing surface.",
+        "source_refs": [
+          0
+        ]
+      }
+    }
+  },
+  {
+    "name": "Unlockify Stream",
+    "url": "https://stream.unlockify.ink/",
+    "summary": "Free video-hosting service with no-login uploads up to 1.9 GB, public playback links, downloads, direct VLC streaming, and subtitle tools.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "The homepage states that use is currently free with no paid pricing plans; the web upload flow displays a per-browser upload allowance of 10.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 1.9,
+        "unit": "GB",
+        "notes": "The homepage advertises video uploads up to 1.9 GB.",
+        "source_refs": [
+          0
+        ]
+      },
+      "max_file_size_guest": {
+        "value": 1.9,
+        "unit": "GB",
+        "notes": "The homepage offers up to 1.9 GB per video without account registration.",
+        "source_refs": [
+          0
+        ]
+      },
+      "retention": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "A guaranteed lifetime or fixed deletion schedule for uploaded videos is not published on the reviewed homepage or terms.",
+        "source_refs": [
+          0,
+          1
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "No numeric personal storage quota is published; the service is presented as public video sharing rather than an account-based storage drive.",
+        "source_refs": [
+          0
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "No numeric free download or transfer allowance is published; the terms note that traffic may be limited when necessary.",
+        "source_refs": [
+          1
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "Browser uploads and playback links can be created without a website account; Telegram bot upload is optional.",
+      "source_refs": [
+        0
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "No public upload API or command-line upload documentation is linked from the reviewed official pages."
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The site uses HTTPS and creates public video links. It does not claim end-to-end encryption; public links are not confidential storage.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "tags": [
+      "video-hosting",
+      "guest-upload",
+      "streaming",
+      "public-sharing",
+      "telegram"
+    ],
+    "sources": [
+      {
+        "label": "Official homepage",
+        "url": "https://stream.unlockify.ink/",
+        "retrieved_at": "2026-12-07",
+        "notes": "States free no-account video uploads up to 1.9 GB, ten web uploads per browser, playback/download/VLC links, and subtitle tools."
+      },
+      {
+        "label": "Terms and Conditions",
+        "url": "https://stream.unlockify.ink/terms-and-conditions",
+        "retrieved_at": "2026-12-07",
+        "notes": "Describes free access, optional advertising, Telegram dependency, public-link visibility, permitted use, and potential traffic restrictions."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "see-notes",
+        "notes": "The homepage lists MP4, MKV, MOV, WebM, and other video formats. No complete published file-type allowlist is provided; the terms prohibit unlawful or infringing uploads.",
+        "allowed_extensions": [],
+        "blocked_extensions": [],
+        "source_refs": [
+          0,
+          1
+        ]
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Uploads generate public playable pages, downloadable access, and direct streaming links.",
         "source_refs": [
           0
         ]
