@@ -2261,6 +2261,142 @@
     "reason": "Service shut down in August 2023 after years of abuse and no longer operates as an active host."
   },
   {
+    "name": "AnonTransfer",
+    "url": "https://anontransfer.com/",
+    "summary": "General file-transfer host with anonymous uploads, 10 GB free-plan uploads, 30-day anonymous/free retention, first-party encryption claims, and optional permanent account storage.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "The official pricing section includes a zero-dollar Free plan.",
+      "source_refs": [
+        0
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 10,
+        "unit": "GB",
+        "notes": "The official pricing section lists 10 GB as the Free plan maximum file size; separate homepage copy advertises uploads up to 15 GB and paid plans go higher.",
+        "source_refs": [
+          0
+        ]
+      },
+      "retention": {
+        "value": 30,
+        "unit": "days",
+        "notes": "The official upload and pricing copy says anonymous/free uploads expire after 30 days unless upgraded for permanent storage.",
+        "source_refs": [
+          0
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "conditional",
+        "notes": "Conditional: the Free pricing card says no permanent storage and 30-day file storage, while the FAQ says anonymous users have unlimited storage with 30-day retention.",
+        "source_refs": [
+          0
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "No numeric transfer quota is listed on the official page; the site instead advertises global CDN delivery and high-speed transfers.",
+        "source_refs": [
+          0
+        ]
+      },
+      "max_file_size_account": {
+        "value": 15,
+        "unit": "GB",
+        "notes": "The Pro plan lists a 15 GB maximum file size; the Business plan says unlimited file size.",
+        "source_refs": [
+          0
+        ]
+      },
+      "storage_account": {
+        "value": 10,
+        "unit": "GB",
+        "notes": "The FAQ says registered free users get 10 GB of permanent storage; pricing copy is less explicit, so this is recorded as a first-party but conflicting account-storage claim.",
+        "source_refs": [
+          0
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "Anonymous uploads are advertised, while accounts/premium plans add permanent storage and extra sharing controls.",
+      "source_refs": [
+        0
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "The first-party footer mentions an API area, but no public API documentation was surfaced in the accessible official pages reviewed.",
+      "source_refs": [
+        0
+      ]
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": true,
+      "server_side_encryption": true,
+      "notes": "The homepage claims end-to-end encryption and says files are stored with AES-256 encryption; treat this as a first-party security claim, not an audit.",
+      "source_refs": [
+        0
+      ]
+    },
+    "tags": [
+      "file-sharing",
+      "guest-upload",
+      "video-host",
+      "e2ee",
+      "encrypted-storage"
+    ],
+    "sources": [
+      {
+        "label": "AnonTransfer homepage",
+        "url": "https://anontransfer.com/",
+        "retrieved_at": "2026-05-01",
+        "notes": "Current homepage includes the upload widget, pricing, 10 GB Free-plan max file size, 30-day anonymous/free retention, all-file-format language, and encryption claims."
+      },
+      {
+        "label": "FMHY video file hosts seed",
+        "url": "https://fmhy.net/video-tools#video-file-hosts",
+        "retrieved_at": "2026-05-01",
+        "notes": "Used only as the discovery seed for this batch; host facts are verified against first-party pages where available."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://anontransfer.com/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Domain repurposed: redirects to unrelated bethanylanephotography.com from both VM and laptop-main (HTTP 200 at the wrong site). Retired as discontinued."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "all-or-most",
+        "notes": "The upload copy says all file formats are supported.",
+        "source_refs": [
+          0
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "The site describes generating secure share links after upload.",
+        "source_refs": [
+          0
+        ]
+      }
+    },
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
+  },
+  {
     "name": "ANONYMFILE",
     "url": "https://anonymfile.com/",
     "summary": "Rejected alias lead: anonymfile.com now resolves to FileFast/FileFast-branded pages instead of a distinct ANONYMFILE host.",
@@ -20080,6 +20216,12 @@
         "url": "https://filegram.to/premium",
         "retrieved_at": "2026-05-01",
         "notes": "Official premium page advertises higher premium upload limits up to 50 GB per file."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://filegram.to/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: ERR_NAME_NOT_RESOLVED. Retired as discontinued."
       }
     ],
     "content": {
@@ -20104,8 +20246,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "FileJoker",
@@ -20341,6 +20483,12 @@
         "url": "https://file.karelia.ru/terms",
         "retrieved_at": "2026-04-27",
         "notes": "Current terms describing file-size limits, total upload volume, prohibited content, and retention after last access."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://file.karelia.ru/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: ERR_NAME_NOT_RESOLVED. Retired as discontinued."
       }
     ],
     "content": {
@@ -20361,8 +20509,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "FileMirage",
@@ -21370,10 +21518,16 @@
         "url": "https://github.com/spel987/PolyUploader",
         "retrieved_at": "2026-05-01",
         "notes": "Seed row was used for discovery; current first-party Filepv pages supersede imported size/retention values."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://filepv.com/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: NET::ERR_CERT_COMMON_NAME_INVALID. Retired as discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "FileQ",
@@ -21770,10 +21924,16 @@
         "url": "https://rentry.org/xc48kg",
         "retrieved_at": "2026-05-01",
         "notes": "Seed list claimed 1 GB / 5 GB on signup for FileRift; official pricing cards confirm those limits."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://filerift.com/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: Cloudflare 522 origin timeout. Retired as discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "FileRio",
@@ -21998,6 +22158,12 @@
         "url": "https://www.files.dp.ua/en/terms_of_use/",
         "retrieved_at": "2026-04-26",
         "notes": "Current 100 GB maximum upload size and retention policy up to 25 days."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://files.dp.ua/en/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: NET::ERR_CERT_COMMON_NAME_INVALID. Retired as discontinued."
       }
     ],
     "content": {
@@ -22018,8 +22184,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "files.fm",
@@ -26115,6 +26281,12 @@
         "url": "https://goodstream.one/api.html",
         "retrieved_at": "2026-05-03",
         "notes": "Official API docs show video-file upload parameters with .avi local upload examples and .mp4 remote-upload examples."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://goodstream.one/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: Cloudflare 522 origin timeout. Retired as discontinued."
       }
     ],
     "content": {
@@ -26138,8 +26310,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "Google Drive",
@@ -26520,6 +26692,12 @@
         "url": "https://github.com/spel987/PolyUploader",
         "retrieved_at": "2026-05-01",
         "notes": "Seed source for this review batch. Current dataset values were cross-checked against first-party pages before publication."
+      },
+      {
+        "label": "Liveness check 2026-12-07",
+        "url": "https://www.gulf-up.com/",
+        "retrieved_at": "2026-12-07",
+        "notes": "Unreachable from VM (curl 000) and laptop-main (curl 000); live browser: Cloudflare 522 origin timeout. Retired as discontinued."
       }
     ],
     "content": {
@@ -26542,8 +26720,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "HCL Connections Files Cloud",
@@ -51451,7 +51629,7 @@
     "verification_status": "pending",
     "reason": null
   },
-    {
+  {
     "name": "Unlockify Stream",
     "url": "https://stream.unlockify.ink/",
     "summary": "Free video-hosting service with no-login uploads up to 1.9 GB, public playback links, downloads, direct VLC streaming, and subtitle tools.",
@@ -54757,7 +54935,7 @@
     },
     "limits": {
       "max_file_size": {
-        "value": 0.00001,
+        "value": 1e-05,
         "unit": "MB",
         "notes": "The official premium comparison table lists anonymous max upload file size as 0.00001 MB.",
         "source_refs": [
