@@ -15858,6 +15858,143 @@
     "url": "https://fast.io/",
     "summary": "Team-oriented cloud content workspace with a permanent 50 GB free tier, share links, and a documented API.",
     "free_model": {
+      "notes": "free tier gone. The Free plan is removed: fast.io is now Fastio, an AI workspace, with a 14-day trial and paid plans only (Starter $29/mo). No permanent free tier is listed on the pricing page.",
+      "source_refs": [
+        0
+      ],
+      "value": "free-trial"
+    },
+    "limits": {
+      "max_file_size": {
+        "notes": "Free plan removed, so no free-tier file-size limit exists.",
+        "source_refs": [
+          0
+        ],
+        "unit": null,
+        "value": null
+      },
+      "retention": {
+        "notes": "Free plan removed, so no free-tier retention is published.",
+        "source_refs": [
+          0
+        ],
+        "unit": null,
+        "value": null,
+        "status": "not-published"
+      },
+      "storage": {
+        "notes": "Free plan removed. The cheapest paid plan (Starter, $29/mo) includes 1 TB storage.",
+        "source_refs": [
+          0
+        ],
+        "unit": null,
+        "value": null,
+        "status": "not-published"
+      },
+      "bandwidth": {
+        "notes": "Free plan removed; transfer on paid plans is governed by monthly credits.",
+        "source_refs": [
+          0
+        ],
+        "unit": null,
+        "value": null
+      }
+    },
+    "account": {
+      "required": true,
+      "benefits": "An account is required to use Fast.io workspaces, shares, credits, and API access.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "developer": {
+      "api_available": true,
+      "api_docs_url": "https://docs.fast.io/",
+      "cli_friendly": true,
+      "cli_example": null,
+      "notes": "Fast.io publishes API documentation; the docs expose HTTP endpoints suitable for scripted workflows. No separate first-party CLI command was verified in this batch.",
+      "source_refs": [
+        1,
+        2
+      ]
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The cited official pages use HTTPS and describe security features, but do not claim end-to-end encryption for the free storage plan.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "tags": [
+      "cloud-storage",
+      "sharing",
+      "api",
+      "team-workspace"
+    ],
+    "sources": [
+      {
+        "label": "Fast.io pricing",
+        "url": "https://fast.io/pricing",
+        "retrieved_at": "2026-12-08",
+        "notes": "Official pricing page with Free plan storage, file size, retention, link limits, and free-forever claim."
+      },
+      {
+        "label": "Fast.io API docs",
+        "url": "https://docs.fast.io/",
+        "retrieved_at": "2026-05-01",
+        "notes": "Official API documentation and Agent plan details."
+      },
+      {
+        "label": "Fast.io storage API docs",
+        "url": "https://docs.fast.io/storage.html",
+        "retrieved_at": "2026-05-01",
+        "notes": "Official storage endpoint documentation."
+      },
+      {
+        "label": "File API docs",
+        "url": "https://docs.fast.io/file.html",
+        "retrieved_at": "2026-05-01",
+        "notes": "Official Fast.io file API docs describe files in storage, including file names, paths, byte size, MIME type, checksum, and folders."
+      },
+      {
+        "label": "Official homepage (recheck)",
+        "url": "https://fast.io/",
+        "retrieved_at": "2026-12-08",
+        "notes": "Recheck 2026-12-08: live re-open; recorded facts still match."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "all-or-most",
+        "notes": "Fast.io's official file API models stored files by path, byte size, MIME type, checksum, and folder metadata rather than an extension allowlist. Storage-provider and plan limits still apply.",
+        "source_refs": [
+          3,
+          2
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "The Free plan includes share limits and public-share style storage endpoints.",
+        "source_refs": [
+          0,
+          2
+        ]
+      }
+    },
+    "verification_status": "rejected",
+    "reason": "Free tier no longer exists"
+  },
+  {
+    "name": "Fast.io",
+    "url": "https://fast.io/",
+    "summary": "Team-oriented cloud content workspace with a permanent 50 GB free tier, share links, and a documented API.",
+    "free_model": {
       "value": "free-forever",
       "notes": "Fast.io currently states its Free plan is permanent, not a trial, with no credit card and no time limit.",
       "source_refs": [
@@ -23087,6 +23224,140 @@
     },
     "verification_status": "rejected",
     "reason": "Rejected as a duplicate alias for the already verified canonical Filestore.to host entry."
+  },
+  {
+    "name": "Filestore.to",
+    "url": "https://filestore.to/",
+    "summary": "German cloud-storage/file-sharing service with guest uploads up to 2 GB, generated public links, premium unlimited downloads, and legal restrictions on stored content.",
+    "free_model": {
+      "notes": "Free tier gone: the upload page now states uploads are only possible for logged-in Premium users ('Uploads sind nur für eingeloggte Premium-User möglich'). The homepage still markets the service as free, but no free upload path remains.",
+      "source_refs": [
+        1
+      ],
+      "value": "paid-only"
+    },
+    "limits": {
+      "max_file_size": {
+        "notes": "No free upload path remains; uploads require a logged-in Premium account, so no free max file size applies.",
+        "source_refs": [
+          1
+        ],
+        "unit": null,
+        "value": null
+      },
+      "retention": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "The terms say free-user files may be deleted if volume is exceeded or the contract term ends, and that users have no claim to permanent storage; no fixed current free retention window is published.",
+        "source_refs": [
+          3
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "The cited public pages describe cloud storage but do not publish a numeric free storage quota.",
+        "source_refs": [
+          0,
+          3
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "Bandwidth is conditional. The premium page says premium is required for unrestricted ad-free downloads, but no numeric free transfer quota is published.",
+        "source_refs": [
+          2
+        ]
+      }
+    },
+    "account": {
+      "benefits": "Uploads now require a logged-in Premium account; the free guest upload flow is gone.",
+      "required": true,
+      "source_refs": [
+        1
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "The cited public pages do not document a public API or command-line upload workflow.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "content": {
+      "allowed_file_types": {
+        "mode": "all_except_prohibited",
+        "notes": "The terms frame uploads as user files such as movies, photos, and documents, while prohibiting malware, infringing, pornographic, violent, hate, personal-data, and other unlawful content.",
+        "source_refs": [
+          3
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "The terms say uploaded files are made available under a generated link.",
+        "source_refs": [
+          3
+        ]
+      }
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The public pages are HTTPS, but the terms state Filestore has no influence over who downloads user-uploaded files and do not claim end-to-end encryption.",
+      "source_refs": [
+        3
+      ]
+    },
+    "tags": [
+      "file-host",
+      "guest-upload",
+      "premium-upgrade",
+      "german"
+    ],
+    "sources": [
+      {
+        "label": "Filestore.to homepage",
+        "url": "https://filestore.to/",
+        "retrieved_at": "2026-12-08",
+        "notes": "Official homepage describes Filestore as cloud storage that is simple, fast, and free."
+      },
+      {
+        "label": "Filestore.to upload page",
+        "url": "https://filestore.to/upload",
+        "retrieved_at": "2026-12-08",
+        "notes": "Official upload page exposes public uploads and says users can choose files up to 2 GB."
+      },
+      {
+        "label": "Filestore.to premium page",
+        "url": "https://filestore.to/premium",
+        "retrieved_at": "2026-12-08",
+        "notes": "Official premium page says unrestricted, ad-free downloading requires a premium upgrade."
+      },
+      {
+        "label": "Filestore.to terms",
+        "url": "https://filestore.to/terms",
+        "retrieved_at": "2026-05-01",
+        "notes": "Official terms describe generated links, prohibited content, file deletion conditions, and lack of permanent-storage entitlement."
+      },
+      {
+        "label": "PolyUploader supported-hosts table",
+        "url": "https://github.com/spel987/PolyUploader",
+        "retrieved_at": "2026-05-01",
+        "notes": "Seed table listed Filestore as 2 GB / 15 days; current official upload page confirms 2 GB but the accessible terms do not publish a simple 15-day rule."
+      }
+    ],
+    "verification_status": "rejected",
+    "reason": "Free tier no longer exists"
   },
   {
     "name": "Filestore.to",
@@ -47087,6 +47358,138 @@
     },
     "verification_status": "rejected",
     "reason": "Rejected because SyncsOnline has strong current file-host evidence but unacceptable security/reputation warnings for this curated dataset."
+  },
+  {
+    "name": "Synology C2 Object Storage",
+    "url": "https://c2.synology.com/en-global/object-storage/overview",
+    "summary": "S3-compatible cloud object storage from Synology with a 15 GB freemium tier, 15 GB/month included downloads, and web/S3 client access.",
+    "free_model": {
+      "notes": "free tier gone: the current C2 pricing page offers a 30-day free trial and $7.99/TB/month paid pricing under the unified C2 OneStorage plan; no 15 GB freemium tier is listed on the current pricing or overview pages. Corroborated by s3providers: Synology retired the legacy 15 GB free quota when C2 Object Storage merged into C2 OneStorage on June 22, 2026.",
+      "source_refs": [
+        0,
+        1,
+        3
+      ],
+      "value": "free-trial"
+    },
+    "limits": {
+      "max_file_size": {
+        "notes": "No per-object limit is published on the current pages; the 15 GB figure was tied to the retired freemium allowance.",
+        "source_refs": [
+          0,
+          1
+        ],
+        "unit": null,
+        "value": null
+      },
+      "retention": {
+        "value": null,
+        "unit": null,
+        "status": "no-automatic-expiry",
+        "notes": "No automatic expiry by default. Synology's C2 Object Storage overview says there is no minimum storage duration policy; objects remain user-managed unless the user configures lifecycle, retention, or deletion behavior.",
+        "source_refs": [
+          1
+        ]
+      },
+      "storage": {
+        "notes": "The 15 GB freemium tier is no longer listed; current pricing is $7.99/TB/month with a 30-day free trial.",
+        "source_refs": [
+          0,
+          1
+        ],
+        "status": "not-published",
+        "unit": null,
+        "value": null
+      },
+      "bandwidth": {
+        "notes": "The overview now says data retrieval is free every month with no cap stated; the 15 GB/month freemium download allowance is no longer listed.",
+        "source_refs": [
+          1
+        ],
+        "unit": null,
+        "value": null
+      }
+    },
+    "account": {
+      "required": true,
+      "benefits": "A Synology Account is required to start using C2 Object Storage.",
+      "source_refs": [
+        0
+      ]
+    },
+    "developer": {
+      "api_available": true,
+      "api_docs_url": "https://c2.synology.com/en-global/object-storage/overview",
+      "cli_friendly": true,
+      "cli_example": "aws --endpoint-url https://s3.c2.synology.com s3 cp ./file s3://my-bucket/file",
+      "notes": "Synology says C2 Object Storage is compatible with Amazon S3 API and S3-compatible CLI/client applications.",
+      "source_refs": [
+        1,
+        2
+      ]
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": true,
+      "notes": "Synology documents encrypted transmission over HTTPS/TLS and encryption at rest, but not end-to-end encryption for ordinary object storage.",
+      "source_refs": [
+        1
+      ]
+    },
+    "tags": [
+      "object-storage",
+      "s3-compatible",
+      "api",
+      "cli",
+      "freemium"
+    ],
+    "sources": [
+      {
+        "label": "Synology C2 Object Storage pricing",
+        "url": "https://c2.synology.com/en-us/pricing/object-storage",
+        "retrieved_at": "2026-12-08",
+        "notes": "Official pricing page documenting 15 GB freemium storage and 15 GB monthly downloads."
+      },
+      {
+        "label": "Synology C2 Object Storage overview",
+        "url": "https://c2.synology.com/en-global/object-storage/overview",
+        "retrieved_at": "2026-12-08",
+        "notes": "Official overview with S3 compatibility, browser upload, security, and no-minimum-storage-duration FAQ."
+      },
+      {
+        "label": "Synology C2 Object Storage announcement",
+        "url": "https://www.synology.com/en-us/company/news/article/C2_Object_Storage/Synology",
+        "retrieved_at": "2026-05-01",
+        "notes": "Official announcement describing S3 API compatibility and 15 GB free access."
+      },
+      {
+        "label": "Synology C2 free tier retired (s3providers)",
+        "notes": "Confirms Synology retired the legacy 15 GB free quota when C2 Object Storage merged into the unified C2 OneStorage plan on June 22, 2026.",
+        "retrieved_at": "2026-12-08",
+        "url": "https://s3providers.com/providers/synology-c2"
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "all",
+        "notes": "C2 Object Storage is object storage for unstructured data; the cited pages do not publish extension-based restrictions.",
+        "source_refs": [
+          1
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "S3-compatible tools and object URLs can expose stored objects depending on bucket/object permissions; direct public-share UX is not the main product surface.",
+        "source_refs": [
+          1
+        ]
+      }
+    },
+    "verification_status": "rejected",
+    "reason": "Free tier no longer exists"
   },
   {
     "name": "Synology C2 Object Storage",
