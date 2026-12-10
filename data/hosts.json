@@ -15407,7 +15407,7 @@
       {
         "label": "ImageVenue homepage",
         "url": "https://www.imagevenue.com/",
-        "retrieved_at": "2026-05-01",
+        "retrieved_at": "2026-12-10",
         "notes": "Official homepage exposes a guest upload surface and says files are here to stay, accessible anytime, with compression-free cloud storage."
       },
       {
@@ -15419,13 +15419,13 @@
       {
         "label": "ImageVenue terms",
         "url": "https://www.imagevenue.com/tou",
-        "retrieved_at": "2026-05-01",
+        "retrieved_at": "2026-12-10",
         "notes": "Official terms reserve the right to remove digital content that compromises server security or uses excessive bandwidth."
       },
       {
         "label": "ImageVenue uploader bundle",
         "url": "https://www.imagevenue.com/js/app.js?v=8",
-        "retrieved_at": "2026-05-01",
+        "retrieved_at": "2026-12-10",
         "notes": "First-party frontend bundle configures the Dropzone uploader with maxFilesize: 20, checks files above 20,971,520 bytes, and accepts .jpg,.png,.gif,.jpeg."
       }
     ],
