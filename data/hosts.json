@@ -7307,7 +7307,7 @@
       {
         "label": "Homepage",
         "url": "https://dropmefiles.com/",
-        "retrieved_at": "2026-04-29",
+        "retrieved_at": "2026-12-11",
         "notes": "Current upload size limit, selectable one-download or time-based lifetime, no-registration flow, password protection, and unlimited-speed claim."
       }
     ],
@@ -19537,7 +19537,7 @@
       {
         "label": "Homepage/upload page",
         "url": "https://netu.to/",
-        "retrieved_at": "2026-05-01",
+        "retrieved_at": "2026-12-11",
         "notes": "Upload page lists browser upload, remote upload URLs, FTP upload, 8096 MB max video size, 500 minute max duration, and recommended MP4/H.264/AAC settings."
       },
       {
