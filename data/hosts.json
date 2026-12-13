@@ -12301,6 +12301,16 @@
           1
         ]
       },
+      "storage_guest": {
+        "value": null,
+        "unit": null,
+        "status": "conditional",
+        "notes": "Uploads without an account are temporary and deleted after 24 hours. The public pages do not publish a total guest storage quota; the 10 MB storage allowance belongs to free accounts.",
+        "source_refs": [
+          1,
+          2
+        ]
+      },
       "storage_account": {
         "value": 10,
         "unit": "MB",
