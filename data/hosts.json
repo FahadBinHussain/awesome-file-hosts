@@ -12249,7 +12249,7 @@
   {
     "name": "FileToLink",
     "url": "https://filetolink.app/",
-    "summary": "Turns any file into a link that recipients open without an account, with in-page preview and a QR code for every link. Free up to 10 MB, paid plans from $3/month.",
+    "summary": "Turns any file into a link that recipients open without an account, with in-page preview and a QR code for every link. Free up to 10 MB, paid plans from $3/month, or $15 billed yearly.",
     "free_model": {
       "value": "free-forever",
       "notes": "Guest uploads and free accounts cost nothing; paid plans add storage, larger files, password protection and view tracking.",
