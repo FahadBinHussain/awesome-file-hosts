@@ -12249,7 +12249,7 @@
   {
     "name": "FileToLink",
     "url": "https://filetolink.app/",
-    "summary": "Turns any file into a link that recipients open without an account, with in-page preview and a QR code for every link. Free up to 10 MB, paid plans from $3/month, or $15 billed yearly.",
+    "summary": "Turns any file into a link that recipients open without an account, with in-page preview and a QR code for every link. Free up to 10 MB, paid plans from $15 a year.",
     "free_model": {
       "value": "free-forever",
       "notes": "Guest uploads and free accounts cost nothing; paid plans add storage, larger files, password protection and view tracking.",
@@ -12386,25 +12386,25 @@
       {
         "label": "FileToLink homepage",
         "url": "https://filetolink.app/",
-        "retrieved_at": "2026-12-13",
+        "retrieved_at": "2026-12-17",
         "notes": "Guest upload, free file limit, preview and QR code."
       },
       {
         "label": "FileToLink pricing",
         "url": "https://filetolink.app/pricing",
-        "retrieved_at": "2026-12-13",
+        "retrieved_at": "2026-12-17",
         "notes": "Free and paid plan limits and features."
       },
       {
         "label": "FileToLink terms",
         "url": "https://filetolink.app/terms",
-        "retrieved_at": "2026-12-13",
+        "retrieved_at": "2026-12-17",
         "notes": "24-hour deletion without an account and prohibited content."
       },
       {
         "label": "FileToLink privacy policy",
         "url": "https://filetolink.app/privacy",
-        "retrieved_at": "2026-12-13",
+        "retrieved_at": "2026-12-17",
         "notes": "Where files are stored."
       }
     ]
