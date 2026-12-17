@@ -19,7 +19,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 248 verified hosts checked against current public sources as of 2026-12-12.
+- 249 verified hosts checked against current public sources as of 2026-12-13.
 - 1 main-host leads still in review and 218 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
@@ -127,6 +127,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [files.fm](https://files.fm/) - EU-based cloud storage and file-sharing platform with a free Basic tier, 5 GB max file size, apps across major platforms, and official API docs whose key access is gated to paid plans. _(Free: Free forever | Max: 5 GB | Retention: 60 days | Account: Yes)_
 - [FileShot.io](https://fileshot.io/) - Privacy-first encrypted file-sharing service with no-account uploads, a free 50 GB storage allowance, 10 GB free files, 90-day free expiry, P2P mode, and browser-side zero-knowledge encryption. _(Free: Free forever | Max: 10 GB | Retention: 90 days | Account: No | E2EE)_
 - [Filester](https://filester.me/) - Anonymous beta file host with 10 GB uploads, 45-day no-download deletion, free account file/folder management, no blocked file types, and registered-user password protection. _(Free: Free forever | Max: 10 GB | Retention: 35 days | Account: No | API | CLI)_
+- [FileToLink](https://filetolink.app/) - Turns any file into a link that recipients open without an account, with in-page preview and a QR code for every link. Free up to 10 MB, paid plans from $3/month, or $15 billed yearly. _(Free: Free forever | Max: 10 MB | Retention: 24 hours | Account: No)_
 - [filez.stream](https://filez.stream/) - Account-free file sharing with browser-side encryption, unlimited uploads, files up to 500 GB, and a daily full-speed download allowance followed by slower downloads. _(Free: Free forever | Max: 500 GB | Retention: Not published | Account: No | E2EE)_
 - [Fireload](https://www.fireload.com/) - Freemium file-storage host with guest/free uploads, a 2 GB free/non-account cap, 60-day free inactivity retention, official API documentation, WebDAV navigation, and unmetered-bandwidth marketing. _(Free: Free forever | Max: 2 GB | Retention: 60 days | Account: No | API)_
 - [Free Transfert](https://transfert.free.fr/) - Free's browser-based file transfer service with direct-link sharing, optional password protection, and a larger free allowance for Freebox subscribers. _(Free: Free forever | Max: 10 GB | Retention: 30 days | Account: No)_

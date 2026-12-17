@@ -12247,6 +12247,169 @@
     ]
   },
   {
+    "name": "FileToLink",
+    "url": "https://filetolink.app/",
+    "summary": "Turns any file into a link that recipients open without an account, with in-page preview and a QR code for every link. Free up to 10 MB, paid plans from $3/month, or $15 billed yearly.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "Guest uploads and free accounts cost nothing; paid plans add storage, larger files, password protection and view tracking.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 10,
+        "unit": "MB",
+        "notes": "Free limit per file, with or without an account. Paid plans allow single files up to 20 GB (Starter) or 100 GB (Pro).",
+        "source_refs": [
+          0,
+          1
+        ]
+      },
+      "max_file_size_guest": {
+        "value": 10,
+        "unit": "MB",
+        "notes": "Uploads without an account are limited to 10 MB per file.",
+        "source_refs": [
+          0
+        ]
+      },
+      "max_file_size_account": {
+        "value": 10,
+        "unit": "MB",
+        "notes": "Free accounts can upload files up to 10 MB.",
+        "source_refs": [
+          1
+        ]
+      },
+      "retention": {
+        "value": 24,
+        "unit": "hours",
+        "notes": "Files uploaded without an account are deleted after 24 hours. Links made with a free account don't expire.",
+        "source_refs": [
+          1,
+          2
+        ]
+      },
+      "storage": {
+        "value": 10,
+        "unit": "MB",
+        "notes": "Total storage on a free account.",
+        "source_refs": [
+          1
+        ]
+      },
+      "storage_guest": {
+        "value": null,
+        "unit": null,
+        "status": "conditional",
+        "notes": "Uploads without an account are temporary and deleted after 24 hours. The public pages do not publish a total guest storage quota; the 10 MB storage allowance belongs to free accounts.",
+        "source_refs": [
+          1,
+          2
+        ]
+      },
+      "storage_account": {
+        "value": 10,
+        "unit": "MB",
+        "notes": "Total storage on a free account; paid plans give 20 GB or 100 GB.",
+        "source_refs": [
+          1
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "The public pages do not publish a download or transfer cap.",
+        "source_refs": [
+          1
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "A free account gives 10 MB of storage and links that don't expire. Paid plans add storage, password protection and view tracking, and remove the FileToLink badge.",
+      "source_refs": [
+        1,
+        2
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "Web only; no API or CLI is offered.",
+      "source_refs": [
+        0
+      ]
+    },
+    "content": {
+      "allowed_file_types": {
+        "mode": "all_except_prohibited",
+        "notes": "The terms list no blocked extensions, but forbid illegal content, viruses, scams, phishing and sharing other people's work or private information without permission.",
+        "source_refs": [
+          2
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Every file gets a link and a QR code; PDF, video, audio, images and text open in the page. Password protection is a paid feature.",
+        "source_refs": [
+          0,
+          1
+        ]
+      }
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The terms and privacy policy do not describe end-to-end encryption.",
+      "source_refs": [
+        2,
+        3
+      ]
+    },
+    "tags": [
+      "file-sharing",
+      "guest-upload",
+      "free-account",
+      "temporary",
+      "premium-upgrade"
+    ],
+    "sources": [
+      {
+        "label": "FileToLink homepage",
+        "url": "https://filetolink.app/",
+        "retrieved_at": "2026-12-13",
+        "notes": "Guest upload, free file limit, preview and QR code."
+      },
+      {
+        "label": "FileToLink pricing",
+        "url": "https://filetolink.app/pricing",
+        "retrieved_at": "2026-12-13",
+        "notes": "Free and paid plan limits and features."
+      },
+      {
+        "label": "FileToLink terms",
+        "url": "https://filetolink.app/terms",
+        "retrieved_at": "2026-12-13",
+        "notes": "24-hour deletion without an account and prohibited content."
+      },
+      {
+        "label": "FileToLink privacy policy",
+        "url": "https://filetolink.app/privacy",
+        "retrieved_at": "2026-12-13",
+        "notes": "Where files are stored."
+      }
+    ]
+  },
+  {
     "name": "filez.stream",
     "url": "https://filez.stream/",
     "summary": "Account-free file sharing with browser-side encryption, unlimited uploads, files up to 500 GB, and a daily full-speed download allowance followed by slower downloads.",
