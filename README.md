@@ -19,8 +19,8 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 249 verified hosts checked against current public sources as of 2026-12-17.
-- 1 main-host leads still in review and 218 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
+- 248 verified hosts checked against current public sources as of 2026-12-17.
+- 1 main-host leads still in review and 219 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
 - A source-backed dataset designed for both human browsing and machine reuse.
@@ -68,7 +68,6 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [CryptFiles](https://cryptfiles.cloud/) - EU-hosted end-to-end encrypted file-sharing service with a free 10 GB account, 5 GB free uploads, 10 GB/day full-speed bandwidth, fair-use throttling, browser-side encryption, and optional revenue sharing. _(Free: Free forever | Max: 1 TB | Retention: 12 months | Account: Yes | API | E2EE)_
 - [Curl.by](https://curl.by/) - Small command-line file sharing service with 64 MB uploads, 30-day storage, and a simple cURL upload command. _(Free: Free forever | Max: Not published | Retention: Not published | Account: No | API | CLI)_
 - [CyberFile](https://cyberfile.me/) - Freemium file host with anonymous 10 GB uploads, 14-day free retention, account-based file control, and public API documentation. _(Free: Free forever | Max: 10 GB | Retention: 14 days | Account: No | API)_
-- [Darkibox](https://darkibox.com/) - Video-focused host with 50 GB transfers, browser-side encryption claims, public search for marked-public videos, and a documented upload/file-management API. _(Free: Free forever | Max: 50 GB | Retention: No automatic expiry | Account: Unknown | API | CLI | E2EE)_
 - [Data Vaults](https://datavaults.co/) - XFileSharing-based file host with guest and registered free tiers, API documentation, content-category restrictions, and a registered free tier with 5 GB uploads and 15 GB storage. _(Free: Free forever | Max: 1 GB | Retention: 3 days | Account: No | API | CLI)_
 - [Data.hu](https://data.hu/) - Hungarian file-sharing service with free browser uploads, unlimited advertised storage, optional FTP uploads, and premium-gated large downloads. _(Free: Free forever | Max: 2 GB | Retention: 60 days | Account: No | CLI)_
 - [Degoo](https://degoo.com/) - Consumer cloud backup service with a free 20 GB tier, web access, and mobile apps, but no current desktop client. _(Free: Free forever | Max: 256 MB | Retention: 90 days | Account: Yes)_
