@@ -19,8 +19,8 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 248 verified hosts checked against current public sources as of 2026-12-17.
-- 1 main-host leads still in review and 219 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
+- 245 verified hosts checked against current public sources as of 2026-12-21.
+- 1 main-host leads still in review and 222 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
 - A source-backed dataset designed for both human browsing and machine reuse.
@@ -179,12 +179,10 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [MoePantsu](https://www.moepantsu.com/) - Kawaii-styled public file host with 128 MiB uploads, drag-and-drop browser uploading, and a public GitHub/source link. _(Free: Free forever | Max: 128 MiB | Retention: Conditional | Account: No)_
 - [mp4upload](https://www.mp4upload.com/) - Video hosting provider with normal and premium accounts, all-video-format uploads, 6-month inactive retention for normal accounts, and API navigation. _(Free: Free forever | Max: Not published | Retention: 6 months | Account: Yes | API)_
 - [MyAirBridge](https://www.myairbridge.com/) - Large-file transfer and sharing service with free transfers up to 20 GB and optional online storage features. _(Free: Free forever | Max: 20 GB | Retention: 3 days | Account: No | API)_
-- [Nelion](https://nelion.me/) - XFileSharing-style host with visitor uploads up to 500 MB, free accounts up to 1 GB and 500 GB storage, and short inactivity-based retention. _(Free: Free forever | Max: 500 MB | Retention: 7 days | Account: No)_
 - [NetU](https://netu.to/) - Free video host with guest browser upload, remote URLs, FTP upload, 8096 MB / 500 minute video limits, and recommended MP4/H.264/AAC encoding. _(Free: Free forever | Max: 8096 MB | Retention: No automatic expiry | Account: No)_
 - [Nutstore](https://www.jianguoyun.com/) - Chinese cloud sync and sharing service with a free traffic-based plan and WebDAV support. _(Free: Free forever | Max: 500 MB | Retention: No automatic expiry | Account: Yes | API | CLI)_
 - [Oblako Mail.ru](https://cloud.mail.ru/) - Mail.ru cloud storage service with 8 GB free space, link sharing, mobile apps, a Windows desktop app, and Linux access via WebDAV. _(Free: Free forever | Max: 1 GB | Retention: Conditional | Account: Yes | CLI)_
 - [OneDrive](https://www.microsoft.com/en-us/microsoft-365/onedrive/) - Microsoft's cloud storage service with a 5 GB free tier and official apps across desktop and mobile platforms. _(Free: Free forever | Max: 5 GB | Retention: No automatic expiry | Account: Yes | API)_
-- [OneUpload](https://oneupload.to/) - Video host with free player access, premium-only downloads, no-bandwidth-limit marketing, API documentation navigation, and 30-day inactive free-video retention. _(Free: Free forever | Max: Not published | Retention: 30 days | Account: Yes | API)_
 - [OpenDrive](https://www.opendrive.com/) - Cloud storage, backup, and sync service with a free personal plan, official apps across major platforms, and a public API. _(Free: Free forever | Max: 100 MB | Retention: No automatic expiry | Account: Yes | API)_
 - [Oracle Cloud Infrastructure Object Storage](https://www.oracle.com/cloud/storage/object-storage/) - OCI object storage with Always Free capacity, 10 TiB objects, REST/S3-compatible APIs, CLI access, and public/pre-authenticated sharing options. _(Free: Free forever | Max: 10 TiB | Retention: No automatic expiry | Account: Yes | API | CLI)_
 - [Origrid](https://origrid.io) - Large-file host with a one-click anonymous upload gate, a clean single-button download page with no fake buttons, tiered activity-based retention, and a REST API with webhooks for uploaders. _(Free: Free forever | Max: 50 GB | Retention: 90 days | Account: No | API)_
@@ -253,7 +251,6 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [Ulozto](https://ulozto.net/) - Modern cloud storage service whose free account starts at 1 GB and can unlock 25 GB after card verification, with official mobile apps, Windows backup tooling, end-to-end encryption claims, and a resumable upload API. _(Free: Free forever | Max: 1 GB | Retention: No automatic expiry | Account: Yes | API | CLI | E2EE)_
 - [Unlockify Stream](https://stream.unlockify.ink/) - Free video-hosting service with no-login uploads up to 1.9 GB, public playback links, downloads, direct VLC streaming, and subtitle tools. _(Free: Free forever | Max: 1.9 GB | Retention: Not published | Account: No)_
 - [Up2Share](https://up2sha.re/) - Free-first file, paste, and static-site sharing platform with 1 GB free-account files, 20 GB free storage, 30-day free retention, and API documentation links. _(Free: Free forever | Max: 1 GB | Retention: 30 days | Account: No | API)_
-- [Up4Stream](https://up4stream.com/) - Free-account video hosting and streaming platform for content creators, with a 20 GB free-account file limit. _(Free: Free forever | Max: 20 GB | Retention: Not published | Account: Yes)_
 - [UpFiles](https://upfiles.com/) - Free-account upload-and-earn host with 25 GB free storage, 10 GB remote URL import limit, and file retention based on download activity in the last 20 days. _(Free: Free forever | Max: 10 GB | Retention: 60 days | Account: Yes)_
 - [Upload.ee](https://www.upload.ee/) - Estonian file host with anonymous uploads, broad file-type support, and clear free retention rules for guest and registered users. _(Free: Free forever | Max: 100 MB | Retention: 50 days | Account: No)_
 - [Uploadcare](https://uploadcare.com/) - File-handling platform for web and mobile apps with uploads, storage, processing, and CDN delivery; 1 GB free tier, REST APIs, official CLI, and SDKs. _(Free: Free forever | Max: 500 MB | Retention: No automatic expiry | Account: Yes | API | CLI)_

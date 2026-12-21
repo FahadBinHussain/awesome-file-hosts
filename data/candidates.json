@@ -36739,10 +36739,16 @@
         "url": "https://github.com/spel987/PolyUploader",
         "retrieved_at": "2026-05-01",
         "notes": "Seed row was used for discovery; current first-party Nelion pages supersede imported limits."
+      },
+      {
+        "label": "Liveness check 2026-12-21",
+        "url": "https://nelion.me/",
+        "retrieved_at": "2026-12-21",
+        "notes": "VM: 2026-12-19 and 2026-12-21 curl GET https://nelion.me/ landed on https://ww1.nelion.me/ with 410 Gone; 2026-12-20 and later 2026-12-21 GET returned only a 166-byte openresty 403 Forbidden page, no host UI. Laptop: 2026-12-21 curl -L https://nelion.me/ returned the same 166-byte openresty 403 Forbidden page. Both places confirm no working service; service discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "Nerushare",
@@ -38046,6 +38052,12 @@
         "url": "https://github.com/spel987/PolyUploader",
         "retrieved_at": "2026-05-01",
         "notes": "Seed source for this review batch. Current dataset values were cross-checked against first-party pages before publication."
+      },
+      {
+        "label": "Liveness check 2026-12-21",
+        "url": "https://oneupload.to/",
+        "retrieved_at": "2026-12-21",
+        "notes": "VM: repeated liveness checks redirected https://oneupload.to/ to http://survey-twist.com/ and http://ww19.oneupload.to/; 2026-12-21 curl GET with a browser user agent landed on https://example.com/ placeholder, and plain GET returned only a 474-byte JS Loading challenge page with no host UI. Laptop: 2026-12-21 curl -L https://oneupload.to/ returned the same 474-byte JS Loading challenge page, no host UI. Both places confirm the domain is repurposed and no working service remains; service discontinued."
       }
     ],
     "content": {
@@ -38066,8 +38078,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "OpenDrive",
@@ -52493,10 +52505,16 @@
         "url": "https://up4stream.com/",
         "retrieved_at": "2026-05-01",
         "notes": "Official homepage describing free signup, free uploads, video streaming, CDN delivery, and 20 GB free-account / 30 GB premium file-size limits."
+      },
+      {
+        "label": "Liveness check 2026-12-21",
+        "url": "https://up4stream.com/",
+        "retrieved_at": "2026-12-21",
+        "notes": "VM: repeated liveness checks redirected https://up4stream.com/ to http://survey-twist.com/; 2026-12-20 and 2026-12-21 curl GET landed on http://ww547.up4stream.com/ with 401 and a 9-byte Forbidden body, no host UI. Laptop: 2026-12-21 curl -L https://up4stream.com/ returned the same 401 Forbidden at http://ww547.up4stream.com/. Both places confirm the domain is repurposed and no working service remains; service discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "Upera",
