@@ -24110,6 +24110,133 @@
     ]
   },
   {
+    "name": "SkipLogin",
+    "url": "https://skiplogin.com/",
+    "summary": "No-account temporary pages for text and files: up to 7 files and 500 MB per page, a link name the uploader picks, a QR code, optional password, and automatic deletion after 10 minutes to 7 days.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "The homepage and FAQ describe free use with no signup, and no paid plan is published.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 500,
+        "unit": "MB",
+        "notes": "The FAQ allows up to 7 files per page and 500 MB in total, so a single file can use the full 500 MB.",
+        "source_refs": [
+          1
+        ]
+      },
+      "retention": {
+        "value": 7,
+        "unit": "days",
+        "notes": "Pages delete after 24 hours by default. The uploader can choose 10 minutes, 1 hour, 24 hours, 3 days, or 7 days; 7 days is the maximum.",
+        "source_refs": [
+          1
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "not-applicable",
+        "notes": "This is a temporary share service, not a persistent storage plan. The 500 MB limit applies to each page.",
+        "source_refs": [
+          1
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "The cited pages do not publish a bandwidth or download quota.",
+        "source_refs": [
+          0,
+          1
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "No account or email is needed to upload or download.",
+      "source_refs": [
+        1
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "The cited pages do not document a public API or command-line upload.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "content": {
+      "allowed_file_types": {
+        "mode": "see-notes",
+        "notes": "The terms prohibit viruses, scam links, illegal files, stolen content, and private information meant to harm someone. No full allowlist is published on the cited pages.",
+        "source_refs": [
+          2
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Anyone who knows the link can open a page unless the uploader turns on Page lock with a password. Shared pages are set to noindex.",
+        "source_refs": [
+          1
+        ]
+      }
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "Files travel over HTTPS and sit in private storage. The site's own article says SkipLogin is not end-to-end encrypted and its operators could open files.",
+      "source_refs": [
+        1,
+        3
+      ]
+    },
+    "tags": [
+      "temporary",
+      "guest-upload",
+      "password-protection",
+      "file-sharing"
+    ],
+    "sources": [
+      {
+        "label": "SkipLogin homepage",
+        "url": "https://skiplogin.com/",
+        "retrieved_at": "2026-12-22",
+        "notes": "Official homepage shows no-account pages for text and files with automatic deletion."
+      },
+      {
+        "label": "SkipLogin FAQ",
+        "url": "https://skiplogin.com/faq",
+        "retrieved_at": "2026-12-22",
+        "notes": "Official FAQ verifies no account, 7 files and 500 MB per page, the five timers with a 7-day maximum, password lock, HTTPS, and noindex pages."
+      },
+      {
+        "label": "SkipLogin terms",
+        "url": "https://skiplogin.com/terms",
+        "retrieved_at": "2026-12-22",
+        "notes": "Official terms verify the prohibited content rules."
+      },
+      {
+        "label": "What the SkipLogin server sees",
+        "url": "https://skiplogin.com/blog/what-skiplogin-server-sees",
+        "retrieved_at": "2026-12-22",
+        "notes": "Official article verifies that files are not end-to-end encrypted and are kept in private storage."
+      }
+    ]
+  },
+  {
     "name": "SlightURL",
     "url": "https://slighturl.com/",
     "summary": "Free URL shortener and file-sharing service with 200 MB file uploads, temporary links, analytics, QR codes, and a free Bearer-token REST API.",

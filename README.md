@@ -19,7 +19,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 245 verified hosts checked against current public sources as of 2026-12-22.
+- 246 verified hosts checked against current public sources as of 2026-12-22.
 - 1 main-host leads still in review and 222 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
@@ -214,6 +214,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [SendSpace](https://www.sendspace.com/) - Transfer-oriented file sharing service with a current 300 MB free upload limit and optional recipient delivery without requiring recipient accounts. _(Free: Free forever | Max: 300 MB | Retention: 30 days | Account: No)_
 - [Sendvid](https://sendvid.com/) - No-account video host with free anonymous uploads, optional free accounts for management, 3 GB or 90-minute video uploads, and 90-day inactivity retention. _(Free: Free forever | Max: 3 GB | Retention: 90 days | Account: No)_
 - [SharePlace](https://shareplace.org/) - File hosting service with browser uploads, account-based management, and a documented public API. _(Free: Free forever | Max: 500 MB | Retention: 90 days | Account: No | API)_
+- [SkipLogin](https://skiplogin.com/) - No-account temporary pages for text and files: up to 7 files and 500 MB per page, a link name the uploader picks, a QR code, optional password, and automatic deletion after 10 minutes to 7 days. _(Free: Free forever | Max: 500 MB | Retention: 7 days | Account: No)_
 - [SlightURL](https://slighturl.com/) - Free URL shortener and file-sharing service with 200 MB file uploads, temporary links, analytics, QR codes, and a free Bearer-token REST API. _(Free: Free forever | Max: 200 MB | Retention: 24 hours | Account: No | API)_
 - [Smash](https://fromsmash.com/) - Freemium large-file transfer service with no-account free sends, 2 GB priority free transfers, non-priority larger uploads, 7-day free availability, AES/SSL security claims, and paid API/SDK products. _(Free: Free forever | Max: Not published | Retention: 7 days | Account: No | API)_
 - [Stashr](https://stashr.wtf/) - Guest-friendly file-sharing host with 500 MB files, selectable expiry or download limits, and optional client-side encryption. _(Free: Free forever | Max: 1 GB | Retention: Conditional | Account: No | E2EE)_
