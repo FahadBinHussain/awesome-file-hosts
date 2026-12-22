@@ -24139,9 +24139,8 @@
         ]
       },
       "storage": {
-        "value": null,
-        "unit": null,
-        "status": "not-applicable",
+        "value": 0,
+        "unit": "GB",
         "notes": "This is a temporary share service, not a persistent storage plan. The 500 MB limit applies to each page.",
         "source_refs": [
           1
