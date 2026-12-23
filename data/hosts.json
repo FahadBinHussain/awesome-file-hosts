@@ -24976,19 +24976,20 @@
   {
     "name": "StreamRuby",
     "url": "https://streamruby.com/",
-    "summary": "Video hosting provider with HLS/adaptive playback, 20 GB uploads, 60-day no-download expiry, free 250 GB storage, and cURL-friendly API docs.",
+    "summary": "Video hosting provider with HLS/adaptive playback, 10 GB free uploads, 60-day inactivity expiry, free storage starting at 250 GB, and cURL-friendly API docs.",
     "free_model": {
       "value": "free-forever",
-      "notes": "The official FAQ describes free adaptive bitrate streaming, with premium required only for specific direct-link/ad-removal workflows.",
+      "notes": "The official FAQ and premium page describe a Free Creator plan with unlimited streaming traffic; Premium Creator and Business Streaming are paid upgrades.",
       "source_refs": [
-        0
+        0,
+        3
       ]
     },
     "limits": {
       "max_file_size": {
-        "value": 20000,
-        "unit": "MB",
-        "notes": "The official premium comparison table lists 20,000 MB as the max upload file size for both free and premium.",
+        "value": 10,
+        "unit": "GB",
+        "notes": "The official premium comparison table lists a 10 GB maximum upload file size for Free Creator (20 GB for Premium Creator and Business Streaming).",
         "source_refs": [
           3
         ]
@@ -24996,7 +24997,7 @@
       "retention": {
         "value": 60,
         "unit": "days",
-        "notes": "The official premium comparison table lists a 60-day no-download file expiration period.",
+        "notes": "The official premium page says free videos are removed after 60 days without views or downloads.",
         "source_refs": [
           3
         ]
@@ -25004,15 +25005,16 @@
       "storage": {
         "value": 250,
         "unit": "GB",
-        "notes": "The official premium comparison table lists 250 GB storage space for the free tier.",
+        "notes": "The official premium page lists Free Creator storage as 250 GB plus 250 GB for every 1,500 views in the last 30 days; the FAQ confirms Free Creator starts with 250 GB.",
         "source_refs": [
+          0,
           3
         ]
       },
       "bandwidth": {
         "value": null,
         "unit": null,
-        "notes": "Bandwidth is conditional. The official premium comparison lists unlimited download volume, but also shows plan-dependent download speed and separate 20 TB monthly traffic for premium direct-link workflows.",
+        "notes": "Bandwidth is conditional. Both Creator plans include unlimited streaming traffic, while Business Streaming requires a separately purchased metered traffic package.",
         "source_refs": [
           0,
           3
@@ -25021,24 +25023,26 @@
       "storage_account": {
         "value": 500,
         "unit": "GB",
-        "notes": "The FAQ and premium page list 500 GB default premium/direct-link storage.",
+        "notes": "The FAQ and premium page list 500 GB included storage for Premium Creator and Business Streaming.",
         "source_refs": [
           0,
           3
         ]
       },
       "bandwidth_account": {
-        "value": 20,
-        "unit": "TB/month",
-        "notes": "For premium direct-link/ad-removal workflows, the FAQ says traffic is 20 TB monthly.",
+        "value": null,
+        "unit": null,
+        "status": "conditional",
+        "notes": "No single paid traffic allowance: Creator plans include unlimited streaming traffic, while Business Streaming traffic is bought in packages from 1 TB to 500 TB per 30 days.",
         "source_refs": [
-          0
+          0,
+          3
         ]
       }
     },
     "account": {
       "required": true,
-      "benefits": "Account access is required for uploads/API and premium direct-link workflows; free adaptive streaming is available before premium direct-link upgrades.",
+      "benefits": "Account access is required for uploads and API use; Free Creator is the free account tier, with Premium Creator and Business Streaming as paid upgrades.",
       "source_refs": [
         0,
         1
@@ -25077,14 +25081,14 @@
       {
         "label": "StreamRuby FAQ",
         "url": "https://streamruby.com/faq",
-        "retrieved_at": "2026-05-01",
-        "notes": "Official FAQ describes video hosting, free adaptive bitrate/HLS streaming, searchable public videos, video-format uploads, direct-link requirements, 500 GB default premium storage, and 20 TB monthly premium traffic."
+        "retrieved_at": "2026-12-23",
+        "notes": "Official FAQ describes Free Creator starting at 250 GB storage growing with views, 60-day inactivity removal, unlimited Creator streaming traffic, and 500 GB Premium/Business storage."
       },
       {
         "label": "StreamRuby API docs",
         "url": "https://streamruby.com/api.html",
-        "retrieved_at": "2026-05-01",
-        "notes": "Official API docs show account, upload server, video upload, URL upload, subtitle upload, file management, folder management, and cURL examples."
+        "retrieved_at": "2026-12-23",
+        "notes": "Official API docs show account API-key authentication, upload-server, video upload, URL upload, subtitle upload, file management, folder management, and cURL examples."
       },
       {
         "label": "PolyUploader supported-hosts table",
@@ -25095,8 +25099,8 @@
       {
         "label": "StreamRuby premium page",
         "url": "https://streamruby.com/premium",
-        "retrieved_at": "2026-05-01",
-        "notes": "Official premium table verifies 20,000 MB max upload size for free and premium, 250 GB free storage, unlimited download volume, 320 Kbytes/sec free download speed, 60-day no-download expiry, and 500 GB premium storage."
+        "retrieved_at": "2026-12-23",
+        "notes": "Official premium table verifies 10 GB Free Creator max upload size (20 GB paid), 250 GB starting free storage plus view-based growth, 60-day free inactivity deletion, unlimited Creator streaming traffic, and 500 GB paid storage."
       }
     ],
     "content": {
