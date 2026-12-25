@@ -30027,8 +30027,8 @@
       {
         "label": "UploadNow homepage",
         "url": "https://uploadnow.io/",
-        "retrieved_at": "2026-05-01",
-        "notes": "Official homepage verified in a live browser: guest uploads are active, all file types are accepted, downloads are described as unlimited, and the service positions itself as essentially free with optional account upgrades."
+        "retrieved_at": "2026-12-25",
+        "notes": "Homepage re-opened live 2026-12-25: title \"Free upload and file sharing with UploadNow.io\", meta description \"UploadNow is a free file storage and sharing service with no limits\"; live JS bundle still carries guest/anonymous profile and free-anon warning strings. FAQ is client-rendered and was not text-verified this run, so its source date is unchanged."
       },
       {
         "label": "UploadNow FAQ",
