@@ -40081,10 +40081,16 @@
         "url": "https://www.plustransfer.com/",
         "retrieved_at": "2026-05-01",
         "notes": "Current official PlusTransfer redirect surface for DataTransfer, describing free transfers up to 10 GB, no subscriptions, password protection, expiry controls, and self-destruct options."
+      },
+      {
+        "label": "Liveness check 2026-12-26",
+        "url": "https://www.plustransfer.com/",
+        "retrieved_at": "2026-12-26",
+        "notes": "VM and laptop both fetched https://www.plustransfer.com/ on 2026-12-26 and got only a JS redirect to /lander (parked-domain pattern, no transfer service), fifth consecutive day parked from the VM. Service discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "Pomf.lain.la",
@@ -54132,6 +54138,12 @@
         "url": "https://github.com/spel987/PolyUploader",
         "retrieved_at": "2026-05-01",
         "notes": "Seed source for this review batch. Current dataset values were cross-checked against first-party pages before publishing or rejecting."
+      },
+      {
+        "label": "Liveness check 2026-12-26",
+        "url": "https://uploadfile.pl/",
+        "retrieved_at": "2026-12-26",
+        "notes": "VM and laptop both fetched https://uploadfile.pl/ on 2026-12-26 and got a Polish online-casino ranking site (title \"Najlepsze Kasyna Online w Polsce 2026\"), no upload form; first seen repurposed 2026-12-25 from the VM. Domain repurposed, service discontinued."
       }
     ],
     "content": {
@@ -54152,8 +54164,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "UploadFlix",

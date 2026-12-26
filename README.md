@@ -19,8 +19,8 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 246 verified hosts checked against current public sources as of 2026-12-25.
-- 1 main-host leads still in review and 222 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
+- 244 verified hosts checked against current public sources as of 2026-12-25.
+- 1 main-host leads still in review and 224 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
 - A source-backed dataset designed for both human browsing and machine reuse.
@@ -196,7 +196,6 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [Pinata](https://pinata.cloud/) - Managed IPFS pinning and file storage platform with a 1 GB free tier, dedicated gateways, REST API, TypeScript SDK, and Go CLI. _(Free: Free forever | Max: 25 GB | Retention: No automatic expiry | Account: Yes | API | CLI)_
 - [Pixeldrain](https://pixeldrain.com/) - Fast file sharing service with expiry-on-inactivity behavior, plus FTPS and rclone support for paid filesystem usage. _(Free: Free forever | Max: 100 GB | Retention: 60 days | Account: Yes | API | CLI)_
 - [PixVid](https://pixvid.org/) - Public media host for images and short videos with direct links, NSFW flagging, optional expiry, and a documented upload API. _(Free: Free forever | Max: 16 MB | Retention: Conditional | Account: No | API | CLI)_
-- [PlusTransfer](https://www.plustransfer.com/) - No-account large-file transfer service now served through DataTransfer, with free transfers up to 10 GB and expiry controls. _(Free: Free forever | Max: 10 GB | Retention: Conditional | Account: No)_
 - [Proton Drive](https://proton.me/drive) - End-to-end encrypted cloud storage with 5 GB free storage, secure share links, and no official public API. _(Free: Free forever | Max: 5 GB | Retention: No automatic expiry | Account: Yes | E2EE)_
 - [put.re](https://put.re/) - Anonymous file-sharing service with browser uploads, direct links, optional albums, and a public API. _(Free: Free forever | Max: 200 MB | Retention: No automatic expiry | Account: No | API | CLI)_
 - [qu.ax](https://qu.ax/) - Simple public file host with 256 MB uploads, selectable storage duration from 1 day to permanent, ShareX support, and an explicit supported-file list. _(Free: Free forever | Max: 256 MB | Retention: Conditional | Account: No | CLI)_
@@ -255,7 +254,6 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [UpFiles](https://upfiles.com/) - Free-account upload-and-earn host with 25 GB free storage, 10 GB remote URL import limit, and file retention based on download activity in the last 20 days. _(Free: Free forever | Max: 10 GB | Retention: 60 days | Account: Yes)_
 - [Upload.ee](https://www.upload.ee/) - Estonian file host with anonymous uploads, broad file-type support, and clear free retention rules for guest and registered users. _(Free: Free forever | Max: 100 MB | Retention: 50 days | Account: No)_
 - [Uploadcare](https://uploadcare.com/) - File-handling platform for web and mobile apps with uploads, storage, processing, and CDN delivery; 1 GB free tier, REST APIs, official CLI, and SDKs. _(Free: Free forever | Max: 500 MB | Retention: No automatic expiry | Account: Yes | API | CLI)_
-- [UploadFile.pl](https://uploadfile.pl/) - Polish file-upload site with a public upload form, optional sign-in, public file listings, and a 5.98 GB maximum file size. _(Free: Free forever | Max: 5.98 GB | Retention: Not published | Account: No)_
 - [UploadFiles.io](https://ufile.io/) - Free file sharing service with no-registration guest uploads, 5 GB max file size, optional expiry controls, and an upgrade path to free managed storage. _(Free: Free forever | Max: 5 GB | Retention: 30 days | Account: No)_
 - [UploadFlix](https://1uploadflix.net/) - No-registration file host with 5 GB files, long-term storage claims, unlimited transfer marketing, FileUploader availability, and an end-to-end-encryption claim. _(Free: Free forever | Max: 5 GB | Retention: Not published | Account: No | E2EE)_
 - [UploadHive](https://uploadhive.com/) - XFileSharing-powered file host with guest file/remote URL uploads, unlimited advertised free upload size/download volume, registered 98 GB storage, and inactivity-based retention. _(Free: Free forever | Max: Unlimited | Retention: 50 days | Account: No)_
