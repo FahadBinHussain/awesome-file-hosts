@@ -19,7 +19,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 244 verified hosts checked against current public sources as of 2026-12-25.
+- 245 verified hosts checked against current public sources as of 2026-12-30.
 - 1 main-host leads still in review and 224 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
@@ -164,6 +164,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [ki.tc](https://ki.tc/) - Minimal command-line oriented one-time file service with curl upload examples and generated public download links. _(Free: Free forever | Max: Not published | Retention: Conditional | Account: No | API | CLI)_
 - [Koofr](https://koofr.eu/) - European cloud storage service with 10 GB free forever, WebDAV and rclone access, public sharing, and strong privacy positioning without trackers. _(Free: Free forever | Max: 10 GB | Retention: No automatic expiry | Account: Yes | CLI)_
 - [LimeWire](https://limewire.com/) - Modern browser-based file sharing platform with end-to-end encrypted transfers, guest uploads, and a free 4 GB upload allowance. _(Free: Free forever | Max: 10 GB | Retention: 7 days | Account: No | E2EE)_
+- [Link in Seconds](https://linkinseconds.com/) - Share files or albums by link, with in-browser playback for audio and video. The free account includes 5 MB of total storage. _(Free: Free forever | Max: 5 MB | Retention: No automatic expiry | Account: Yes | API | CLI)_
 - [Litterbox](https://litterbox.catbox.moe/) - Catbox's temporary anonymous upload service with 1 GB uploads and selectable expiries up to 3 days. _(Free: Free forever | Max: 1 GB | Retention: Conditional | Account: No)_
 - [lmfiles](https://lmfiles.com/) - API-only free file host for agents and scripts, with API-key registration, 100 MB uploads, public download URLs, and 90-day inactivity expiry. _(Free: Free forever | Max: 100 MB | Retention: 90 days | Account: Yes | API | CLI)_
 - [Lufi (AdminForge)](https://upload.adminforge.de/) - AdminForge-hosted Lufi instance for client-side encrypted temporary file sharing with no registration, selectable 24 hour/7 day/30 day expiry, deletion links, and AGPL-licensed software. _(Free: Free forever | Max: Not published | Retention: 30 days | Account: No | E2EE)_
