@@ -17261,6 +17261,172 @@
     }
   },
   {
+    "name": "Link in Seconds",
+    "url": "https://linkinseconds.com/",
+    "summary": "Share files or albums by link, with in-browser playback for audio and video. The free account includes 5 MB of total storage.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "The free plan requires no card. Larger uploads and HTML pages require a paid plan.",
+      "source_refs": [
+        0
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 5,
+        "unit": "MB",
+        "notes": "One file can use the entire free allocation if the account is empty.",
+        "source_refs": [
+          0
+        ]
+      },
+      "max_file_size_account": {
+        "value": 5,
+        "unit": "MB",
+        "notes": "The same storage cap applies across all links.",
+        "source_refs": [
+          0
+        ]
+      },
+      "retention": {
+        "value": null,
+        "unit": null,
+        "status": "no-automatic-expiry",
+        "notes": "Free links have no automatic expiry while the account stays within its storage allowance. Owners can set an expiry.",
+        "source_refs": [
+          0,
+          4,
+          5
+        ]
+      },
+      "storage": {
+        "value": 5,
+        "unit": "MB",
+        "notes": "Total storage across individual files and albums.",
+        "source_refs": [
+          0
+        ]
+      },
+      "storage_account": {
+        "value": 5,
+        "unit": "MB",
+        "notes": "Combined free account capacity.",
+        "source_refs": [
+          0
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "The product FAQ states there is no monthly transfer cap. Fair use applies and the terms exclude bulk backup, mirroring and resale. No numeric bandwidth quota is given.",
+        "source_refs": [
+          4,
+          6
+        ]
+      }
+    },
+    "account": {
+      "required": true,
+      "benefits": "Senders sign in to publish and manage files. A listener can play a public audio link without an account.",
+      "source_refs": [
+        1,
+        5
+      ]
+    },
+    "developer": {
+      "api_available": true,
+      "api_docs_url": "https://linkinseconds.com/docs/api/uploads",
+      "cli_friendly": true,
+      "cli_example": null,
+      "notes": "Official curl examples cover requesting an upload URL, sending the bytes and publishing the link. Free accounts have a 30 uploads per hour API limit.",
+      "source_refs": [
+        1,
+        2
+      ]
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": true,
+      "notes": "The terms document TLS and storage-provider encryption at rest. The service and its safety providers can access file contents.",
+      "source_refs": [
+        4
+      ]
+    },
+    "tags": [
+      "file-sharing",
+      "audio",
+      "video",
+      "albums",
+      "api"
+    ],
+    "sources": [
+      {
+        "label": "Plans and limits",
+        "url": "https://linkinseconds.com/docs/plans-and-limits",
+        "retrieved_at": "2026-12-30",
+        "notes": "Free file and storage limits, albums and expiration."
+      },
+      {
+        "label": "Developer overview",
+        "url": "https://linkinseconds.com/docs/developers",
+        "retrieved_at": "2026-12-30",
+        "notes": "Account requirements, API access and request limits."
+      },
+      {
+        "label": "Upload API",
+        "url": "https://linkinseconds.com/docs/api/uploads",
+        "retrieved_at": "2026-12-30",
+        "notes": "Three-step curl upload example."
+      },
+      {
+        "label": "Supported file types",
+        "url": "https://linkinseconds.com/docs/file-types",
+        "retrieved_at": "2026-12-30",
+        "notes": "Supported formats and content checks."
+      },
+      {
+        "label": "Terms",
+        "url": "https://linkinseconds.com/terms",
+        "retrieved_at": "2026-12-30",
+        "notes": "Encryption, fair use and restrictions."
+      },
+      {
+        "label": "Audio sharing",
+        "url": "https://linkinseconds.com/audio-to-link",
+        "retrieved_at": "2026-12-30",
+        "notes": "Listener access and browser playback."
+      },
+      {
+        "label": "Product FAQ for assistants",
+        "url": "https://linkinseconds.com/llms.txt",
+        "retrieved_at": "2026-12-30",
+        "notes": "The file-size answer states there is no monthly transfer cap."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "see-notes",
+        "notes": "Supported types include audio, video, images and PDFs. HTML pages require a paid plan. The service checks actual file contents and prohibits malware.",
+        "allowed_extensions": [],
+        "blocked_extensions": [],
+        "source_refs": [
+          0,
+          3,
+          4
+        ]
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Public links support browser playback. Owners can restrict access.",
+        "source_refs": [
+          5
+        ]
+      }
+    }
+  },
+  {
     "name": "Litterbox",
     "url": "https://litterbox.catbox.moe/",
     "summary": "Catbox's temporary anonymous upload service with 1 GB uploads and selectable expiries up to 3 days.",
