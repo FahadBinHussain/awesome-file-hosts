@@ -4161,10 +4161,16 @@
         "url": "https://github.com/IO-Technologies/bashupload",
         "retrieved_at": "2026-05-01",
         "notes": "Official source repository describing CLI/browser/mobile uploads, deployment-configured size limits, and configurable removal after days/downloads."
+      },
+      {
+        "label": "Liveness check 2026-12-31",
+        "url": "https://bashupload.com/",
+        "retrieved_at": "2026-12-31",
+        "notes": "VM curl to https://bashupload.com/ failed empty-reply (exit 52) and laptop curl failed DNS resolution (exit 6) on 2026-12-31; unreachable from the VM since at least 2026-12-10. Public DNS (Google and Cloudflare DoH) shows bashupload.com delegated to registrar parking nameservers (dns1/dns2.registrar-servers.com) with no A or AAAA record. Service discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "BayFiles",
@@ -16005,10 +16011,16 @@
         "url": "https://docs.fast-file.com/file-download",
         "retrieved_at": "2026-05-01",
         "notes": "Official API docs verify GET /{file_id}/download and include a cURL download example."
+      },
+      {
+        "label": "Liveness check 2026-12-31",
+        "url": "https://fast-file.com/",
+        "retrieved_at": "2026-12-31",
+        "notes": "VM curl to https://fast-file.com/ and docs.fast-file.com failed empty-reply (exit 52) and laptop curl failed DNS resolution (exit 6) on 2026-12-31; unreachable from the VM since at least 2026-12-09. Public DNS (Google and Cloudflare DoH) returns SERVFAIL for A/AAAA/NS/SOA on fast-file.com, so the domain no longer resolves anywhere. Service discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "Fast.io",
@@ -41287,10 +41299,16 @@
         "url": "https://github.com/spel987/PolyUploader",
         "retrieved_at": "2026-05-01",
         "notes": "Seed row was used for discovery; imported max-size/retention text was not normalized because current first-party pages did not confirm those values."
+      },
+      {
+        "label": "Liveness check 2026-12-31",
+        "url": "https://ranoz.gg/",
+        "retrieved_at": "2026-12-31",
+        "notes": "VM curl to https://ranoz.gg/ failed empty-reply (exit 52) and laptop curl failed DNS resolution (exit 6) on 2026-12-31; unreachable from the VM for weeks. Public DNS (Google and Cloudflare DoH) returns NXDOMAIN for ranoz.gg (A/AAAA/NS/SOA), so the domain is gone. Service discontinued."
       }
     ],
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "RapidFileShare",
@@ -51533,6 +51551,12 @@
         "url": "https://github.com/nokonoko/Uguu",
         "retrieved_at": "2026-04-29",
         "notes": "Official source repository describing Uguu as a lightweight file host and explicitly listing upload rate limiting as a built-in feature."
+      },
+      {
+        "label": "Liveness check 2026-12-31",
+        "url": "https://uguu.se/",
+        "retrieved_at": "2026-12-31",
+        "notes": "VM curl to https://uguu.se/ and /api failed empty-reply (exit 52) and laptop curl failed DNS resolution (exit 6) on 2026-12-31; unreachable from the VM since at least 2026-12-09. Public DNS (Google and Cloudflare DoH) returns SERVFAIL for A/AAAA/NS/SOA on uguu.se, so the domain no longer resolves anywhere. Service discontinued."
       }
     ],
     "content": {
@@ -51553,8 +51577,8 @@
         ]
       }
     },
-    "verification_status": "verified",
-    "reason": null
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "Ulozto",
@@ -58963,6 +58987,154 @@
     },
     "verification_status": "verified",
     "reason": null
+  },
+  {
+    "name": "Your File Store",
+    "url": "https://yourfilestore.com/",
+    "summary": "Simple no-account file upload service with private download links, optional password protection, and long-lived files that stay active with periodic access.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "This published host has a verified free, guest, or free-account path in the dataset. Recheck first-party sources if the service moves to trial-only or paid-only access.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": 500,
+        "unit": "MB",
+        "notes": "The current official upload page and FAQ both state files can be up to 500 MB in size.",
+        "source_refs": [
+          0
+        ]
+      },
+      "retention": {
+        "value": 60,
+        "unit": "days",
+        "notes": "Files remain available indefinitely as long as they are accessed at least once every 60 days.",
+        "source_refs": [
+          0
+        ]
+      },
+      "storage": {
+        "value": null,
+        "unit": null,
+        "status": "conditional",
+        "notes": "Storage is conditional. The cited public pages do not publish a total storage quota, and file availability instead depends on the 60-day activity rule rather than a reusable account-space allowance.",
+        "source_refs": [
+          0
+        ]
+      },
+      "bandwidth": {
+        "value": null,
+        "unit": null,
+        "notes": "Bandwidth is conditional. Your File Store does not publish a numeric transfer cap, and the current official download pages insert a setup/wait step before delivering the file and explicitly ask users to support the free service through adverts.",
+        "source_refs": [
+          3
+        ]
+      },
+      "max_file_size_guest": {
+        "value": 500,
+        "unit": "MB",
+        "notes": "The current official upload page and FAQ both state guest uploads can be up to 500 MB in size.",
+        "source_refs": [
+          0
+        ]
+      }
+    },
+    "account": {
+      "required": false,
+      "benefits": "No membership or signup is required to upload and share files.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "developer": {
+      "api_available": false,
+      "api_docs_url": null,
+      "cli_friendly": false,
+      "cli_example": null,
+      "notes": "The cited public pages do not document a public API or command-line upload workflow.",
+      "source_refs": [
+        0
+      ]
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": null,
+      "notes": "The service uses private download links and optional password protection, but the cited public pages do not claim end-to-end encryption.",
+      "source_refs": [
+        0
+      ]
+    },
+    "tags": [
+      "file-sharing",
+      "no-account-required",
+      "password-protection",
+      "private-links"
+    ],
+    "sources": [
+      {
+        "label": "Upload Page",
+        "url": "https://yourfilestore.com/",
+        "retrieved_at": "2026-04-26",
+        "notes": "Current service description, 500 MB limit, optional password protection, and private-link behavior."
+      },
+      {
+        "label": "FAQ",
+        "url": "https://yourfilestore.com/faq.html",
+        "retrieved_at": "2026-04-26",
+        "notes": "Current 500 MB limit and 60-day inactivity retention policy."
+      },
+      {
+        "label": "About",
+        "url": "https://yourfilestore.com/about.html",
+        "retrieved_at": "2026-04-26",
+        "notes": "Current no-signup statement and advertising-supported service description."
+      },
+      {
+        "label": "Download page",
+        "url": "https://yourfilestore.com/download/923354/F1.23.Champions.Edition.torrent.html",
+        "retrieved_at": "2026-04-29",
+        "notes": "Current official download page showing a setup/wait step before download delivery and ad-supported free access."
+      },
+      {
+        "label": "Liveness check 2026-12-31",
+        "url": "https://yourfilestore.com/",
+        "retrieved_at": "2026-12-31",
+        "notes": "VM curl to https://yourfilestore.com/ and /faq.html failed empty-reply (exit 52) and laptop curl failed DNS resolution (exit 6) on 2026-12-31; unreachable from the VM since at least 2026-12-09. Public DNS (Google and Cloudflare DoH) shows yourfilestore.com delegated to registrar parking nameservers (dns1/dns2.registrar-servers.com) with no A or AAAA record. Service discontinued."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "all-or-most",
+        "notes": "Your File Store's FAQ says users can store any type of file except scripts that could accidentally run on the server, giving examples such as .pl, .php, .phps, .py, .htaccess, and .htc. The site recommends archiving blocked scripts first.",
+        "source_refs": [
+          1
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": [
+          ".htaccess",
+          ".htc",
+          ".php",
+          ".phps",
+          ".pl",
+          ".py"
+        ]
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Public link or share-page support is part of this verified file-sharing record; see the cited source notes for the current sharing surface.",
+        "source_refs": [
+          0
+        ]
+      }
+    },
+    "verification_status": "rejected",
+    "reason": "Service discontinued"
   },
   {
     "name": "YourFileStore",
