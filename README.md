@@ -19,7 +19,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 
 ## What this includes
 
-- 240 verified hosts checked against current public sources as of 2026-12-30.
+- 241 verified hosts checked against current public sources as of 2027-01-01.
 - 1 main-host leads still in review and 229 rejected entries preserved in [`data/candidates.json`](data/candidates.json) with reasons and references.
 - 0 other-ways-to-share candidates, 0 mirror-uploader candidates, and 0 cloud-migration candidates staged in their own pending files.
 - A free-first dataset that prioritizes genuinely usable free tiers, guest flows, and honest headline limits.
@@ -113,6 +113,7 @@ Explore the full interface in the site app at `/` and the spreadsheet-style data
 - [Fileditch](https://new.fileditch.com/) - Anonymous file-sharing host with a no-auth HTTP API, 25 GB files, and low-disk cleanup only after 30 days of inactivity. _(Free: Free forever | Max: 150 GB | Retention: Conditional | Account: No | API | CLI)_
 - [FileFactory](https://www.filefactory.com/) - Long-running file hosting service with free accounts, 5 GB upload limits, and 90-day storage for free members. _(Free: Free forever | Max: 2 GB | Retention: 30 days | Account: No)_
 - [FileFast](https://file.fast/) - Modern file-sharing and cloud-storage service with guest uploads, file analytics, public API access, and a free tier with monthly bandwidth limits. _(Free: Free forever | Max: 5 GB | Retention: 7 days | Account: No | API | CLI)_
+- [FileFeed](https://www.filefeed.io/) - Hosted SFTP with a web file manager, share links and upload links; the free plan has one SFTP login, 1 GB of storage and a REST API. _(Free: Free forever | Max: Not published | Retention: Not published | Account: Yes | API | CLI)_
 - [FileGarden](https://filegarden.com/) - Persistent file-linking service that lets users upload files for long-lived sharing, with active user gardens and lightweight account features. _(Free: Free forever | Max: 100 MiB | Retention: No automatic expiry | Account: No)_
 - [FileGo.app](https://filego.app/) - Simple malware-scanning no-account file-sharing web app with 2 GB uploads, 7-day link expiration, QR/email/SMS/Telegram share options, and reporting workflow. _(Free: Free forever | Max: 2 GB | Retention: 7 days | Account: No)_
 - [FileGo.at](https://filego.at/) - No-account FileGoat file-sharing service with 5 GB uploads, selectable expiry up to 90 days, local browser bucket history, media previews, and any-file upload. _(Free: Free forever | Max: 5 GB | Retention: 90 days | Account: No)_
