@@ -10413,6 +10413,122 @@
     }
   },
   {
+    "name": "FileFeed",
+    "url": "https://www.filefeed.io/",
+    "summary": "Hosted SFTP with a web file manager, share links and upload links; the free plan has one SFTP login, 1 GB of storage and a REST API.",
+    "free_model": {
+      "value": "free-forever",
+      "notes": "The facts page says the free plan is not a trial and stays free. No card is needed.",
+      "source_refs": [
+        0
+      ]
+    },
+    "limits": {
+      "max_file_size": {
+        "value": null,
+        "unit": null,
+        "notes": "The public pages do not publish a per-file limit.",
+        "source_refs": [
+          0
+        ]
+      },
+      "retention": {
+        "value": null,
+        "unit": null,
+        "status": "not-published",
+        "notes": "The public pages do not publish a retention rule for stored files. A share link without an expiry date ends after 30 days.",
+        "source_refs": [
+          0
+        ]
+      },
+      "storage": {
+        "value": 1,
+        "unit": "GB",
+        "notes": "Free plan storage.",
+        "source_refs": [
+          0
+        ]
+      },
+      "bandwidth": {
+        "value": 5,
+        "unit": "GB/month",
+        "notes": "Free plan transfer.",
+        "source_refs": [
+          0
+        ]
+      }
+    },
+    "account": {
+      "required": true,
+      "benefits": "One SFTP login with its own folder, web file manager, share links, upload links, upload webhook, REST API and MCP server. Sign-up asks for a company email address.",
+      "source_refs": [
+        0
+      ]
+    },
+    "developer": {
+      "api_available": true,
+      "api_docs_url": "https://docs.filefeed.io/",
+      "cli_friendly": true,
+      "cli_example": "sftp your-username@sftp.filefeed.io",
+      "notes": "Any SFTP client works on port 22. REST API with an API key, and a TypeScript SDK on npm.",
+      "source_refs": [
+        0,
+        1
+      ]
+    },
+    "security": {
+      "https_only": true,
+      "e2ee": false,
+      "server_side_encryption": true,
+      "notes": "Files are encrypted at rest in Amazon S3 in the EU. SFTP login with a password or SSH keys, and an IP allow list for each login.",
+      "source_refs": [
+        0
+      ]
+    },
+    "tags": [
+      "sftp",
+      "free-account",
+      "api",
+      "webhooks",
+      "share-links",
+      "upload-links",
+      "ssh-keys",
+      "dev-friendly"
+    ],
+    "sources": [
+      {
+        "label": "FileFeed facts",
+        "url": "https://www.filefeed.io/facts",
+        "retrieved_at": "2027-01-01",
+        "notes": "Official page with the plans, limits, login options, storage and API."
+      },
+      {
+        "label": "FileFeed documentation",
+        "url": "https://docs.filefeed.io/automated-flows/sftp-clients",
+        "retrieved_at": "2027-01-01",
+        "notes": "Official guide for SFTP clients: host, port and login."
+      }
+    ],
+    "content": {
+      "allowed_file_types": {
+        "mode": "see-notes",
+        "notes": "The public pages name no blocked file types for storage.",
+        "source_refs": [
+          0
+        ],
+        "allowed_extensions": [],
+        "blocked_extensions": []
+      },
+      "public_sharing": {
+        "value": true,
+        "notes": "Share links to a file or folder, with an optional password, expiry date and use limit.",
+        "source_refs": [
+          0
+        ]
+      }
+    }
+  },
+  {
     "name": "FileGarden",
     "url": "https://filegarden.com/",
     "summary": "Persistent file-linking service that lets users upload files for long-lived sharing, with active user gardens and lightweight account features.",
